@@ -1,75 +1,5 @@
 [
   {
-    "id": "santfeliu-3367152@agenda.santfeliu.local",
-    "title": "Torneig internacional de bàsquet U15",
-    "start": "2026-12-05T09:00:00+01:00",
-    "end": "2026-12-05T15:00:00+01:00",
-    "description": "Activitats Esportives: Torneig internacional de bàsquet U15\n\nTipus: Activitats Esportives\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367152",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Activitats Esportives",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3367152"
-  },
-  {
-    "id": "santfeliu-3366828@agenda.santfeliu.local",
-    "title": "Bàsquet Cadet Masculí CB Santfeliuenc (Blau) - Basket Almeda (1)",
-    "start": "2026-12-05T16:00:00+01:00",
-    "end": "2026-12-05T17:30:00+01:00",
-    "description": "Competició esportiva: Bàsquet Cadet Masculí CB Santfeliuenc (Blau) - Basket Almeda (1)\n\nTipus: Competició esportiva\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3366828",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Competició esportiva",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3366828"
-  },
-  {
-    "id": "santfeliu-3366829@agenda.santfeliu.local",
-    "title": "Handbol Sènior Masculí Club Handbol Sant Llorenç (Vermell) - H Cooperativa Sant Boi",
-    "start": "2026-12-05T16:00:00+01:00",
-    "end": "2026-12-05T17:30:00+01:00",
-    "description": "Competició esportiva: Handbol Sènior Masculí Club Handbol Sant Llorenç (Vermell) - H Cooperativa Sant Boi\n\nTipus: Competició esportiva\nLloc: Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3366829",
-    "location": "Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004",
-    "locationName": "Pavelló Municipal d'Esports Andrey Xepkin",
-    "address": "C. Mataró 0004",
-    "type": "Competició esportiva",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3366829"
-  },
-  {
-    "id": "santfeliu-3367153@agenda.santfeliu.local",
-    "title": "Torneig internacional de bàsquet U15",
-    "start": "2026-12-05T17:30:00+01:00",
-    "end": "2026-12-05T23:00:00+01:00",
-    "description": "Activitats Esportives: Torneig internacional de bàsquet U15\n\nTipus: Activitats Esportives\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367153",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Activitats Esportives",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3367153"
-  },
-  {
-    "id": "santfeliu-3366832@agenda.santfeliu.local",
-    "title": "Handbol Sènior Masculí Club Handbol Sant Llorenç (Negre) - H Creu Alta",
-    "start": "2026-12-05T17:40:00+01:00",
-    "end": "2026-12-05T18:40:00+01:00",
-    "description": "Competició esportiva: Handbol Sènior Masculí Club Handbol Sant Llorenç (Negre) - H Creu Alta\n\nTipus: Competició esportiva\nLloc: Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3366832",
-    "location": "Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004",
-    "locationName": "Pavelló Municipal d'Esports Andrey Xepkin",
-    "address": "C. Mataró 0004",
-    "type": "Competició esportiva",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3366832"
-  },
-  {
     "id": "santfeliu-3367154@agenda.santfeliu.local",
     "title": "Torneig internacional de bàsquet U15",
     "start": "2026-12-06T09:00:00+01:00",
@@ -294,20 +224,6 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3337378"
   },
   {
-    "id": "santfeliu-3363646@agenda.santfeliu.local",
-    "title": "PetitLab d'imatges i lletres",
-    "start": "2026-12-14T17:30:00+01:00",
-    "end": "2026-12-14T18:30:00+01:00",
-    "description": "Nadal i reis: PetitLab d'imatges i lletres\n\nUn espai de trobada en família on els contes seran els protagonistes. Acompanyats de la Judith Navarro experta en mediació i educació literària i en un entorn acollidor i agradable compartirem moments de lectura plegats i descobrirem nous títols i nous models lectors que podrem gaudir en família. A càrrec de: Judith Navarro Inscripcions: a partir del 3 de desembre per telèfon presencialment o a través del formulari https://forms.gle/rYjQW5mZh5eFbu6p7 Nombre màxim de participants: 15 infants (2 adults per unitat familiar) Edat recomanada: De 3 a 5 anys\n\nTipus: Nadal i reis\nLloc: Biblioteca M. Roig - Infantil\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3363646",
-    "location": "Biblioteca M. Roig - Infantil - C. Verge de Montserrat 0003 BX 02",
-    "locationName": "Biblioteca M. Roig - Infantil",
-    "address": "C. Verge de Montserrat 0003 BX 02",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3363646"
-  },
-  {
     "id": "santfeliu-3365807@agenda.santfeliu.local",
     "title": "PetitLab d'imatges i lletres",
     "start": "2026-12-14T17:30:00+01:00",
@@ -320,6 +236,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3365807"
+  },
+  {
+    "id": "santfeliu-3363646@agenda.santfeliu.local",
+    "title": "PetitLab d'imatges i lletres",
+    "start": "2026-12-14T17:30:00+01:00",
+    "end": "2026-12-14T18:30:00+01:00",
+    "description": "Nadal i reis: PetitLab d'imatges i lletres\n\nUn espai de trobada en família on els contes seran els protagonistes. Acompanyats de la Judith Navarro experta en mediació i educació literària i en un entorn acollidor i agradable compartirem moments de lectura plegats i descobrirem nous títols i nous models lectors que podrem gaudir en família. A càrrec de: Judith Navarro Inscripcions: a partir del 3 de desembre per telèfon presencialment o a través del formulari https://forms.gle/rYjQW5mZh5eFbu6p7 Nombre màxim de participants: 15 infants (2 adults per unitat familiar) Edat recomanada: De 3 a 5 anys\n\nTipus: Nadal i reis\nLloc: Biblioteca M. Roig - Infantil\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3363646",
+    "location": "Biblioteca M. Roig - Infantil - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Infantil",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Nadal i reis",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3363646"
   },
   {
     "id": "santfeliu-3363647@agenda.santfeliu.local",
@@ -1300,5 +1230,33 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3337388"
+  },
+  {
+    "id": "santfeliu-3339540@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)",
+    "start": "2027-02-02T17:15:00+01:00",
+    "end": "2027-02-02T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS - Marc Crivillé\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339540",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3339540"
+  },
+  {
+    "id": "santfeliu-3339589@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)",
+    "start": "2027-02-02T19:15:00+01:00",
+    "end": "2027-02-02T21:00:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339589",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3339589"
   }
 ]
