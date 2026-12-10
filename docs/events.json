@@ -1,47 +1,5 @@
 [
   {
-    "id": "santfeliu-3338251@agenda.santfeliu.local",
-    "title": "Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)",
-    "start": "2026-12-10T17:15:00+01:00",
-    "end": "2026-12-10T19:15:00+01:00",
-    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Crivillé)-Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3338251",
-    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
-    "locationName": "Palau Falguera - Auditori",
-    "address": "C. Falguera 0002 BX",
-    "type": "Concerts i audicions musicals",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3338251"
-  },
-  {
-    "id": "santfeliu-3363645@agenda.santfeliu.local",
-    "title": "Taller STEM Descobrim el Beebot",
-    "start": "2026-12-10T17:30:00+01:00",
-    "end": "2026-12-10T18:30:00+01:00",
-    "description": "Activitats Literàries: Taller STEM Descobrim el Beebot\n\nA l'inici del taller coneixerem el robot BeeBot i ens familiaritzarem amb el seu funcionament a través de preguntes proves i experimentació. També ens iniciarem en el concepte de programació començant amb reptes bàsics. I finalment superarem el repte d'orientar-nos en un plànol i donar instruccions a la BeeBot perquè es desplaci a través del taulell en diferents direccions per tal que arribi al seu rusc. A càrrec de: eXplorium Inscripcions: a partir del 2 de desembre per telèfon presencialment o a través del formulari https://forms.gle/os67pnZBbKT7FmTL7 Edat recomanada: de 6 a 12 anys Nombre màxim de participants: 20\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3363645",
-    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
-    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
-    "address": "C. Verge de Montserrat 0003 BX 02",
-    "type": "Activitats Literàries",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3363645"
-  },
-  {
-    "id": "santfeliu-3339714@agenda.santfeliu.local",
-    "title": "Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)",
-    "start": "2026-12-10T19:15:00+01:00",
-    "end": "2026-12-10T21:00:00+01:00",
-    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé- Ignasi Franco) Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339714",
-    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
-    "locationName": "Palau Falguera - Auditori",
-    "address": "C. Falguera 0002 BX",
-    "type": "Concerts i audicions musicals",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3339714"
-  },
-  {
     "id": "santfeliu-3361550@agenda.santfeliu.local",
     "title": "12è OPEN NINTAI CUP - SPANISH INTERNATIONAL OPEN KYOKUSHIN-KAN 2026",
     "start": "2026-12-11T17:30:00+01:00",
@@ -112,6 +70,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3367740"
   },
   {
+    "id": "santfeliu-3368043@agenda.santfeliu.local",
+    "title": "Futbol Prebenjamí Mixt Peña Recreativa SF (Groc) - CF Sant Just (B)",
+    "start": "2026-12-12T09:00:00+01:00",
+    "end": "2026-12-12T10:00:00+01:00",
+    "description": "Competició esportiva: Futbol Prebenjamí Mixt Peña Recreativa SF (Groc) - CF Sant Just (B)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368043",
+    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
+    "locationName": "Camp de Futbol Municipal Falguera",
+    "address": "C. Reverend Martí Duran 0002 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368043"
+  },
+  {
     "id": "santfeliu-3367791@agenda.santfeliu.local",
     "title": "Handbol Aleví Femení Club Handbol Sant Llorenç - H Creu Alta",
     "start": "2026-12-12T09:00:00+01:00",
@@ -154,6 +126,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3367789"
   },
   {
+    "id": "santfeliu-3368082@agenda.santfeliu.local",
+    "title": "Voleibol Cadet Mixt Club Voleibol SF - AE SÀNDOR (Negre)",
+    "start": "2026-12-12T09:00:00+01:00",
+    "end": "2026-12-12T11:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Cadet Mixt Club Voleibol SF - AE SÀNDOR (Negre)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368082",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368082"
+  },
+  {
     "id": "santfeliu-3367973@agenda.santfeliu.local",
     "title": "XX Gran Premi de natació màster Antoni Marrugat",
     "start": "2026-12-12T09:00:00+01:00",
@@ -168,6 +154,34 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3367973"
   },
   {
+    "id": "santfeliu-3368183@agenda.santfeliu.local",
+    "title": "Futbol sala Benjamí Mixt CE Futsal Santfeliu Miquel Martí i Pol (B) - FS Cornellà (B)",
+    "start": "2026-12-12T10:00:00+01:00",
+    "end": "2026-12-12T11:00:00+01:00",
+    "description": "Competició esportiva: Futbol sala Benjamí Mixt CE Futsal Santfeliu Miquel Martí i Pol (B) - FS Cornellà (B)\n\nTipus: Competició esportiva\nLloc: Pista Exterior PME Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368183",
+    "location": "Pista Exterior PME Andrey Xepkin - C. Mataró 0004",
+    "locationName": "Pista Exterior PME Andrey Xepkin",
+    "address": "C. Mataró 0004",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368183"
+  },
+  {
+    "id": "santfeliu-3368046@agenda.santfeliu.local",
+    "title": "Futbol Aleví Mixt Peña Recreativa SF (Verd) - BSB Sports Club",
+    "start": "2026-12-12T10:15:00+01:00",
+    "end": "2026-12-12T11:15:00+01:00",
+    "description": "Competició esportiva: Futbol Aleví Mixt Peña Recreativa SF (Verd) - BSB Sports Club\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368046",
+    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
+    "locationName": "Camp de Futbol Municipal Falguera",
+    "address": "C. Reverend Martí Duran 0002 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368046"
+  },
+  {
     "id": "santfeliu-3367751@agenda.santfeliu.local",
     "title": "Futbol sala Aleví Masculí Futsal SF (B) - CE Barri Riera (B)",
     "start": "2026-12-12T10:20:00+01:00",
@@ -180,6 +194,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3367751"
+  },
+  {
+    "id": "santfeliu-3368081@agenda.santfeliu.local",
+    "title": "Futbol Aleví Mixt Santfeliuenc FC (D) - UE Sant Ildefons (C)",
+    "start": "2026-12-12T10:30:00+01:00",
+    "end": "2026-12-12T11:30:00+01:00",
+    "description": "Competició esportiva: Futbol Aleví Mixt Santfeliuenc FC (D) - UE Sant Ildefons (C)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368081",
+    "location": "Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX",
+    "locationName": "Camp de Futbol Municipal Les Grases",
+    "address": "C. Mataró 0002 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368081"
   },
   {
     "id": "santfeliu-3367741@agenda.santfeliu.local",
@@ -224,6 +252,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3367736"
   },
   {
+    "id": "santfeliu-3368180@agenda.santfeliu.local",
+    "title": "Futbol sala Prebenjamí Mixt CE Futsal Santfeliu Miquel Martí i Pol (A) - CEB Riera (Verd)",
+    "start": "2026-12-12T11:00:00+01:00",
+    "end": "2026-12-12T12:00:00+01:00",
+    "description": "Competició esportiva: Futbol sala Prebenjamí Mixt CE Futsal Santfeliu Miquel Martí i Pol (A) - CEB Riera (Verd)\n\nTipus: Competició esportiva\nLloc: Pista Exterior PME Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368180",
+    "location": "Pista Exterior PME Andrey Xepkin - C. Mataró 0004",
+    "locationName": "Pista Exterior PME Andrey Xepkin",
+    "address": "C. Mataró 0004",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368180"
+  },
+  {
     "id": "santfeliu-3367752@agenda.santfeliu.local",
     "title": "Futbol sala Juvenil Masculí Futsal SF (B) - CFS Vilanova (C)",
     "start": "2026-12-12T11:40:00+01:00",
@@ -250,6 +292,34 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3367764"
+  },
+  {
+    "id": "santfeliu-3368077@agenda.santfeliu.local",
+    "title": "Futbol Promeses Mixt Peña Recreativa SF - AE Abrera",
+    "start": "2026-12-12T11:45:00+01:00",
+    "end": "2026-12-12T12:45:00+01:00",
+    "description": "Competició esportiva: Futbol Promeses Mixt Peña Recreativa SF - AE Abrera\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368077",
+    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
+    "locationName": "Camp de Futbol Municipal Falguera",
+    "address": "C. Reverend Martí Duran 0002 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368077"
+  },
+  {
+    "id": "santfeliu-3368182@agenda.santfeliu.local",
+    "title": "Futbol sala Aleví Mixt CE Futsal Santfeliu Escola Nadal - FS Sant Just (Blau)",
+    "start": "2026-12-12T12:00:00+01:00",
+    "end": "2026-12-12T13:00:00+01:00",
+    "description": "Competició esportiva: Futbol sala Aleví Mixt CE Futsal Santfeliu Escola Nadal - FS Sant Just (Blau)\n\nTipus: Competició esportiva\nLloc: Pista Exterior PME Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368182",
+    "location": "Pista Exterior PME Andrey Xepkin - C. Mataró 0004",
+    "locationName": "Pista Exterior PME Andrey Xepkin",
+    "address": "C. Mataró 0004",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368182"
   },
   {
     "id": "santfeliu-3365804@agenda.santfeliu.local",
@@ -306,6 +376,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3367765"
+  },
+  {
+    "id": "santfeliu-3368084@agenda.santfeliu.local",
+    "title": "Futbol sala Benjamí Mixt Virsa (Blau) - CE Futsal Santfeliu Escola Nadal",
+    "start": "2026-12-12T13:00:00+01:00",
+    "end": "2026-12-12T14:00:00+01:00",
+    "description": "Competició esportiva: Futbol sala Benjamí Mixt Virsa (Blau) - CE Futsal Santfeliu Escola Nadal\n\nTipus: Competició esportiva\nLloc: Pista Exterior PME Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368084",
+    "location": "Pista Exterior PME Andrey Xepkin - C. Mataró 0004",
+    "locationName": "Pista Exterior PME Andrey Xepkin",
+    "address": "C. Mataró 0004",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368084"
   },
   {
     "id": "santfeliu-3367753@agenda.santfeliu.local",
@@ -642,20 +726,6 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3367776"
-  },
-  {
-    "id": "santfeliu-3357000@agenda.santfeliu.local",
-    "title": "Ballada solidària de Country",
-    "start": "2026-12-13T11:00:00+01:00",
-    "end": "2026-12-13T13:00:00+01:00",
-    "description": "Nadal i reis: Ballada solidària de Country\n\nJornada solidària i participativa oberta a tothom en què es recolliran aliments que es destinaran a Càritas /la Parròquia per ajudar les persones i famílies més necessitades.\n\nTipus: Nadal i reis\nAdreça: Parc Vuit de Març\nEnllaç: https://www.santfeliu.cat/esdeveniment/3357000",
-    "location": "Parc Vuit de Març",
-    "locationName": "",
-    "address": "Parc Vuit de Març",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3357000"
   },
   {
     "id": "santfeliu-3367730@agenda.santfeliu.local",
@@ -1134,6 +1204,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3363662"
   },
   {
+    "id": "santfeliu-3368265@agenda.santfeliu.local",
+    "title": "CONCERT CORAL DE NADAL A LES TERRASSES DEL PALAU FALGUERA",
+    "start": "2026-12-19T12:00:00+01:00",
+    "end": "2026-12-19T14:00:00+01:00",
+    "description": "Concerts i audicions musicals: CONCERT CORAL DE NADAL A LES TERRASSES DEL PALAU FALGUERA\n\nCONCERT CORAL DE NADAL A LES TERRASSES DEL PALAU FALGUERA\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Terrasses de les Sales Nobles\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368265",
+    "location": "Palau Falguera - Terrasses de les Sales Nobles - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Terrasses de les Sales Nobles",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368265"
+  },
+  {
     "id": "santfeliu-3336737@agenda.santfeliu.local",
     "title": "Futbol Veterans Masculí Penya Blanc Blava SF - UE Sant Ildefons",
     "start": "2026-12-19T15:30:00+01:00",
@@ -1160,20 +1244,6 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3364563"
-  },
-  {
-    "id": "santfeliu-3356338@agenda.santfeliu.local",
-    "title": "Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF",
-    "start": "2026-12-21T17:00:00+01:00",
-    "end": "2026-12-21T22:00:00+01:00",
-    "description": "Nadal i reis: Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356338",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356338"
   },
   {
     "id": "santfeliu-3337380@agenda.santfeliu.local",
@@ -1246,20 +1316,6 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3364565"
   },
   {
-    "id": "santfeliu-3356339@agenda.santfeliu.local",
-    "title": "Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF",
-    "start": "2026-12-22T17:00:00+01:00",
-    "end": "2026-12-22T22:00:00+01:00",
-    "description": "Nadal i reis: Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356339",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356339"
-  },
-  {
     "id": "santfeliu-3339533@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)",
     "start": "2026-12-22T17:15:00+01:00",
@@ -1328,20 +1384,6 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3364566"
-  },
-  {
-    "id": "santfeliu-3356340@agenda.santfeliu.local",
-    "title": "Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF",
-    "start": "2026-12-23T17:00:00+01:00",
-    "end": "2026-12-23T22:00:00+01:00",
-    "description": "Nadal i reis: Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356340",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356340"
   },
   {
     "id": "santfeliu-3363665@agenda.santfeliu.local",
@@ -1736,6 +1778,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3339587"
   },
   {
+    "id": "santfeliu-3368246@agenda.santfeliu.local",
+    "title": "Dia Europeu de la Mediació",
+    "start": "2027-01-20T16:00:00+01:00",
+    "end": "2027-01-20T18:30:00+01:00",
+    "description": "Jornades i seminaris: Dia Europeu de la Mediació\n\nTipus: Jornades i seminaris\nLloc: Centre Cívic Les Tovalloles\nAdreça: Ra. Salut 0007 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368246",
+    "location": "Centre Cívic Les Tovalloles - Ra. Salut 0007 BX",
+    "locationName": "Centre Cívic Les Tovalloles",
+    "address": "Ra. Salut 0007 BX",
+    "type": "Jornades i seminaris",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368246"
+  },
+  {
     "id": "santfeliu-3340069@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)",
     "start": "2027-01-20T17:15:00+01:00",
@@ -2014,5 +2070,19 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3358455"
+  },
+  {
+    "id": "santfeliu-3337390@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)",
+    "start": "2027-02-08T17:15:00+01:00",
+    "end": "2027-02-08T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3337390",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3337390"
   }
 ]
