@@ -1,19 +1,5 @@
 [
   {
-    "id": "santfeliu-3361550@agenda.santfeliu.local",
-    "title": "12è OPEN NINTAI CUP - SPANISH INTERNATIONAL OPEN KYOKUSHIN-KAN 2026",
-    "start": "2026-12-11T17:30:00+01:00",
-    "end": "2026-12-11T21:30:00+01:00",
-    "description": "Activitats Esportives: 12è OPEN NINTAI CUP - SPANISH INTERNATIONAL OPEN KYOKUSHIN-KAN 2026\n\nTipus: Activitats Esportives\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3361550",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Activitats Esportives",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3361550"
-  },
-  {
     "id": "santfeliu-3361551@agenda.santfeliu.local",
     "title": "12è OPEN NINTAI CUP - SPANISH INTERNATIONAL OPEN KYOKUSHIN-KAN 2026",
     "start": "2026-12-12T09:00:00+01:00",
@@ -127,10 +113,10 @@
   },
   {
     "id": "santfeliu-3368082@agenda.santfeliu.local",
-    "title": "Voleibol Cadet Mixt Club Voleibol SF - AE SÀNDOR (Negre)",
+    "title": "Voleibol Cadet Mixt Club Voleibol SF - AE Sàndor (Negre)",
     "start": "2026-12-12T09:00:00+01:00",
-    "end": "2026-12-12T11:00:00+01:00",
-    "description": "Competició esportiva: Voleibol Cadet Mixt Club Voleibol SF - AE SÀNDOR (Negre)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368082",
+    "end": "2026-12-12T10:30:00+01:00",
+    "description": "Competició esportiva: Voleibol Cadet Mixt Club Voleibol SF - AE Sàndor (Negre)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368082",
     "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
     "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
     "address": "C. Mas Lluí 0011 BX",
@@ -252,6 +238,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3367736"
   },
   {
+    "id": "santfeliu-3368269@agenda.santfeliu.local",
+    "title": "Voleibol Cadet Femení Club Voleibol SF (Blau) - Murs Montjuïc (Plata)",
+    "start": "2026-12-12T10:45:00+01:00",
+    "end": "2026-12-12T12:30:00+01:00",
+    "description": "Competició esportiva: Voleibol Cadet Femení Club Voleibol SF (Blau) - Murs Montjuïc (Plata)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368269",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368269"
+  },
+  {
     "id": "santfeliu-3368180@agenda.santfeliu.local",
     "title": "Futbol sala Prebenjamí Mixt CE Futsal Santfeliu Miquel Martí i Pol (A) - CEB Riera (Verd)",
     "start": "2026-12-12T11:00:00+01:00",
@@ -362,6 +362,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3367737"
+  },
+  {
+    "id": "santfeliu-3368270@agenda.santfeliu.local",
+    "title": "Voleibol Juvenil Femení Club Voleibol SF (Blau) - Murs Montjuïc (Plata)",
+    "start": "2026-12-12T12:30:00+01:00",
+    "end": "2026-12-12T14:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Juvenil Femení Club Voleibol SF (Blau) - Murs Montjuïc (Plata)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368270",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368270"
   },
   {
     "id": "santfeliu-3367765@agenda.santfeliu.local",
@@ -560,6 +574,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3367793"
   },
   {
+    "id": "santfeliu-3368271@agenda.santfeliu.local",
+    "title": "Voleibol Sènior Femení Club Voleibol SF (Blau) - CE Sant Cugat Titans (Groc)",
+    "start": "2026-12-12T20:00:00+01:00",
+    "end": "2026-12-12T22:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Sènior Femení Club Voleibol SF (Blau) - CE Sant Cugat Titans (Groc)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368271",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368271"
+  },
+  {
     "id": "santfeliu-3367772@agenda.santfeliu.local",
     "title": "Futbol Aleví S12 Masculí Peña Recreativa SF (C) - AF Sant Vicenç dels Horts (C)",
     "start": "2026-12-13T09:00:00+01:00",
@@ -617,10 +645,10 @@
   },
   {
     "id": "santfeliu-3367728@agenda.santfeliu.local",
-    "title": "Bàsquet Cadet Masculí CB Santfeliuenc (Blanc) - BC Sant Joan Despí",
+    "title": "Bàsquet Cadet Masculí CB Santfeliuenc (Blanc) - BC Sant Joan Despí (B)",
     "start": "2026-12-13T09:15:00+01:00",
     "end": "2026-12-13T10:45:00+01:00",
-    "description": "Competició esportiva: Bàsquet Cadet Masculí CB Santfeliuenc (Blanc) - BC Sant Joan Despí\n\nTipus: Competició esportiva\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367728",
+    "description": "Competició esportiva: Bàsquet Cadet Masculí CB Santfeliuenc (Blanc) - BC Sant Joan Despí (B)\n\nTipus: Competició esportiva\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367728",
     "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
     "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
     "address": "Rbla. Marquesa de Castellbell 0017 BX",
@@ -645,10 +673,10 @@
   },
   {
     "id": "santfeliu-3367743@agenda.santfeliu.local",
-    "title": "Futbol Aleví S11 Masculí Santfeliuenc FC (B) - Agrup. Sant Andreu de la Barca (B)",
+    "title": "Futbol Aleví S11 Masculí Santfeliuenc FC (A) - Agrup. Sant Andreu de la Barca (B)",
     "start": "2026-12-13T10:00:00+01:00",
     "end": "2026-12-13T11:15:00+01:00",
-    "description": "Competició esportiva: Futbol Aleví S11 Masculí Santfeliuenc FC (B) - Agrup. Sant Andreu de la Barca (B)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367743",
+    "description": "Competició esportiva: Futbol Aleví S11 Masculí Santfeliuenc FC (A) - Agrup. Sant Andreu de la Barca (B)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367743",
     "location": "Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX",
     "locationName": "Camp de Futbol Municipal Les Grases",
     "address": "C. Mataró 0002 BX",
@@ -882,6 +910,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3367732"
   },
   {
+    "id": "santfeliu-3368282@agenda.santfeliu.local",
+    "title": "Futbol Veteranes Femení Santfeliuenc FC - UE Sabadellenca",
+    "start": "2026-12-13T17:00:00+01:00",
+    "end": "2026-12-13T18:15:00+01:00",
+    "description": "Competició esportiva: Futbol Veteranes Femení Santfeliuenc FC - UE Sabadellenca\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368282",
+    "location": "Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX",
+    "locationName": "Camp de Futbol Municipal Les Grases",
+    "address": "C. Mataró 0002 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368282"
+  },
+  {
     "id": "santfeliu-3367805@agenda.santfeliu.local",
     "title": "Handbol Sènior Masculí Club Handbol Sant Llorenç (Vermell) - H Andorra",
     "start": "2026-12-13T17:20:00+01:00",
@@ -900,7 +942,7 @@
     "title": "Bàsquet Sènior Masculí CB Santfeliuenc - CB Cerdanyola (A)",
     "start": "2026-12-13T18:00:00+01:00",
     "end": "2026-12-13T19:30:00+01:00",
-    "description": "Competició esportiva: Bàsquet Sènior Masculí CB Santfeliuenc - CB Cerdanyola (A)\n\nTipus: Competició esportiva\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367733",
+    "description": "Competició esportiva: Bàsquet Sènior Masculí CB Santfeliuenc - CB Cerdanyola (A)\n\nSuper Copa\n\nTipus: Competició esportiva\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3367733",
     "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
     "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
     "address": "Rbla. Marquesa de Castellbell 0017 BX",
@@ -908,6 +950,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3367733"
+  },
+  {
+    "id": "santfeliu-3368272@agenda.santfeliu.local",
+    "title": "Voleibol Sènior Masculí Club Voleibol SF (Blau) - SAFA Gavà",
+    "start": "2026-12-13T18:00:00+01:00",
+    "end": "2026-12-13T20:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Sènior Masculí Club Voleibol SF (Blau) - SAFA Gavà\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368272",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368272"
   },
   {
     "id": "santfeliu-3367806@agenda.santfeliu.local",
@@ -1190,6 +1246,34 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3348259"
   },
   {
+    "id": "santfeliu-3368273@agenda.santfeliu.local",
+    "title": "Voleibol Infantil Femení Club Voleibol SF (Blanc) - CV Les Franqueses",
+    "start": "2026-12-19T09:00:00+01:00",
+    "end": "2026-12-19T11:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Infantil Femení Club Voleibol SF (Blanc) - CV Les Franqueses\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368273",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368273"
+  },
+  {
+    "id": "santfeliu-3368274@agenda.santfeliu.local",
+    "title": "Voleibol Cadet Femení Club Voleibol SF (Blanc) - CV Barberà (C)",
+    "start": "2026-12-19T11:00:00+01:00",
+    "end": "2026-12-19T13:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Cadet Femení Club Voleibol SF (Blanc) - CV Barberà (C)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368274",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368274"
+  },
+  {
     "id": "santfeliu-3363662@agenda.santfeliu.local",
     "title": "Activitat familiar El rescat de la màgia del Nadal",
     "start": "2026-12-19T12:00:00+01:00",
@@ -1230,6 +1314,48 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3336737"
+  },
+  {
+    "id": "santfeliu-3368275@agenda.santfeliu.local",
+    "title": "Voleibol Infantil Femení Club Voleibol SF (Blau) - CV Molins (Blanc)",
+    "start": "2026-12-20T13:00:00+01:00",
+    "end": "2026-12-20T14:30:00+01:00",
+    "description": "Competició esportiva: Voleibol Infantil Femení Club Voleibol SF (Blau) - CV Molins (Blanc)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368275",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368275"
+  },
+  {
+    "id": "santfeliu-3368276@agenda.santfeliu.local",
+    "title": "Voleibol Juvenil Masculí Club Voleibol SF - CV Mataró (B)",
+    "start": "2026-12-20T14:30:00+01:00",
+    "end": "2026-12-20T16:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Juvenil Masculí Club Voleibol SF - CV Mataró (B)\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368276",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368276"
+  },
+  {
+    "id": "santfeliu-3368277@agenda.santfeliu.local",
+    "title": "Voleibol Sènior Femení Club Voleibol SF (Blanc) - CV Viladecans",
+    "start": "2026-12-20T16:15:00+01:00",
+    "end": "2026-12-20T18:00:00+01:00",
+    "description": "Competició esportiva: Voleibol Sènior Femení Club Voleibol SF (Blanc) - CV Viladecans\n\nTipus: Competició esportiva\nLloc: Pavelló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368277",
+    "location": "Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX",
+    "locationName": "Pavelló Escolar Esportiu Escola Pau Vila",
+    "address": "C. Mas Lluí 0011 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368277"
   },
   {
     "id": "santfeliu-3364563@agenda.santfeliu.local",
@@ -1412,6 +1538,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3356330"
+  },
+  {
+    "id": "santfeliu-3368348@agenda.santfeliu.local",
+    "title": "1r Torneig de Futbol memorial Antonio Fajardo",
+    "start": "2026-12-27T11:30:00+01:00",
+    "end": "2026-12-27T14:00:00+01:00",
+    "description": "Activitats Esportives: 1r Torneig de Futbol memorial Antonio Fajardo\n\nTipus: Activitats Esportives\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368348",
+    "location": "Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX",
+    "locationName": "Camp de Futbol Municipal Les Grases",
+    "address": "C. Mataró 0002 BX",
+    "type": "Activitats Esportives",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368348"
   },
   {
     "id": "santfeliu-3356341@agenda.santfeliu.local",
@@ -1664,6 +1804,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339586"
+  },
+  {
+    "id": "santfeliu-3368321@agenda.santfeliu.local",
+    "title": "Campanya donació de sang",
+    "start": "2027-01-13T17:00:00+01:00",
+    "end": "2027-01-13T21:00:00+01:00",
+    "description": "Campanya: Campanya donació de sang\n\nCampanya de donació de sang. de 17h a 21h. També fent reserva prèvia en donarsang@gencat.cat\n\nTipus: Campanya\nLloc: Centre Cívic Les Tovalloles\nAdreça: Ra. Salut 0007 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368321",
+    "location": "Centre Cívic Les Tovalloles - Ra. Salut 0007 BX",
+    "locationName": "Centre Cívic Les Tovalloles",
+    "address": "Ra. Salut 0007 BX",
+    "type": "Campanya",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368321"
   },
   {
     "id": "santfeliu-3340068@agenda.santfeliu.local",
@@ -1946,6 +2100,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3339718"
   },
   {
+    "id": "santfeliu-3368339@agenda.santfeliu.local",
+    "title": "Campanya donació de plasma",
+    "start": "2027-01-29T16:30:00+01:00",
+    "end": "2027-01-29T20:30:00+01:00",
+    "description": "Campanya: Campanya donació de plasma\n\nCampanya de donació de plasma. De 16h a 21h. També fent reserva prèvia a donarsang@gencat.cat/plasma.\n\nTipus: Campanya\nLloc: Centre Cívic Mas Lluí\nAdreça: C. Estelí 0010 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368339",
+    "location": "Centre Cívic Mas Lluí - C. Estelí 0010 BX",
+    "locationName": "Centre Cívic Mas Lluí",
+    "address": "C. Estelí 0010 BX",
+    "type": "Campanya",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3368339"
+  },
+  {
     "id": "santfeliu-3337823@agenda.santfeliu.local",
     "title": "Futbol Veterans Masculí Penya Blanc Blava SF - Les Fonts de Terrassa",
     "start": "2027-01-30T15:30:00+01:00",
@@ -2084,5 +2252,33 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3337390"
+  },
+  {
+    "id": "santfeliu-3339541@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)",
+    "start": "2027-02-09T17:15:00+01:00",
+    "end": "2027-02-09T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS - Marc Crivillé\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339541",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3339541"
+  },
+  {
+    "id": "santfeliu-3339590@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)",
+    "start": "2027-02-09T19:15:00+01:00",
+    "end": "2027-02-09T21:00:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339590",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3339590"
   }
 ]
