@@ -1,19 +1,5 @@
 [
   {
-    "id": "santfeliu-3348259@agenda.santfeliu.local",
-    "title": "22a Nit de l'Esport. Lliurament de premis Temporada 2025-2026",
-    "start": "2026-12-18T18:00:00+01:00",
-    "end": "2026-12-18T22:00:00+01:00",
-    "description": "Activitats Esportives: 22a Nit de l'Esport. Lliurament de premis Temporada 2025-2026\n\nTipus: Activitats Esportives\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3348259",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Activitats Esportives",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3348259"
-  },
-  {
     "id": "santfeliu-3368930@agenda.santfeliu.local",
     "title": "Bàsquet Premini Masculí CB Santfeliuenc (Blanc) - Vedruna Gràcia (Verd)",
     "start": "2026-12-19T08:45:00+01:00",
@@ -406,6 +392,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3336737"
   },
   {
+    "id": "santfeliu-3369816@agenda.santfeliu.local",
+    "title": "Bàsquet Júnior Masculí CB Santfeliuenc - CB Boet Mataró",
+    "start": "2026-12-19T16:00:00+01:00",
+    "end": "2026-12-19T17:30:00+01:00",
+    "description": "Competició esportiva: Bàsquet Júnior Masculí CB Santfeliuenc - CB Boet Mataró\n\nTipus: Competició esportiva\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369816",
+    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
+    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
+    "address": "Rbla. Marquesa de Castellbell 0017 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3369816"
+  },
+  {
     "id": "santfeliu-3369038@agenda.santfeliu.local",
     "title": "Futbol Cadet S16 Masculí Peña Recreativa SF (B) - CF Molins de Rei (A)",
     "start": "2026-12-19T16:00:00+01:00",
@@ -462,20 +462,6 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3368937"
   },
   {
-    "id": "santfeliu-3369091@agenda.santfeliu.local",
-    "title": "Futbol Cadet S15 Masculí Peña Recreativa SF (A) - FC Sant Joan Despí San Pancracio (A)",
-    "start": "2026-12-19T18:00:00+01:00",
-    "end": "2026-12-19T19:40:00+01:00",
-    "description": "Competició esportiva: Futbol Cadet S15 Masculí Peña Recreativa SF (A) - FC Sant Joan Despí San Pancracio (A)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369091",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
-    "type": "Competició esportiva",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3369091"
-  },
-  {
     "id": "santfeliu-3368884@agenda.santfeliu.local",
     "title": "Futbol Cadet S16 Masculí Santfeliuenc FC (A) - UD Marianao Poblet (A)",
     "start": "2026-12-19T18:00:00+01:00",
@@ -488,6 +474,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3368884"
+  },
+  {
+    "id": "santfeliu-3369091@agenda.santfeliu.local",
+    "title": "Futbol Infantil S13 Masculí Peña Recreativa SF (A) - FC Sant Joan Despí San Pancracio (A)",
+    "start": "2026-12-19T18:00:00+01:00",
+    "end": "2026-12-19T19:40:00+01:00",
+    "description": "Competició esportiva: Futbol Infantil S13 Masculí Peña Recreativa SF (A) - FC Sant Joan Despí San Pancracio (A)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369091",
+    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
+    "locationName": "Camp de Futbol Municipal Falguera",
+    "address": "C. Reverend Martí Duran 0002 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3369091"
   },
   {
     "id": "santfeliu-3368902@agenda.santfeliu.local",
@@ -770,18 +770,18 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3368853"
   },
   {
-    "id": "santfeliu-3369153@agenda.santfeliu.local",
-    "title": "Futbol Infantil S13 Masculí Peña Recreativa SF (A) - FC Sant Joan Despí San Pancracio (A)",
+    "id": "santfeliu-3369154@agenda.santfeliu.local",
+    "title": "Futbol Cadet S15 Masculí Peña Recreativa SF (B) - UE Castelldefels (E)",
     "start": "2026-12-20T13:00:00+01:00",
-    "end": "2026-12-20T14:30:00+01:00",
-    "description": "Competició esportiva: Futbol Infantil S13 Masculí Peña Recreativa SF (A) - FC Sant Joan Despí San Pancracio (A)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369153",
+    "end": "2026-12-20T14:40:00+01:00",
+    "description": "Competició esportiva: Futbol Cadet S15 Masculí Peña Recreativa SF (B) - UE Castelldefels (E)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369154",
     "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
     "locationName": "Camp de Futbol Municipal Falguera",
     "address": "C. Reverend Martí Duran 0002 BX",
     "type": "Competició esportiva",
     "free": "",
     "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3369153"
+    "url": "https://www.santfeliu.cat/esdeveniment/3369154"
   },
   {
     "id": "santfeliu-3368915@agenda.santfeliu.local",
@@ -854,18 +854,18 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3368276"
   },
   {
-    "id": "santfeliu-3369154@agenda.santfeliu.local",
-    "title": "Futbol Cadet S15 Masculí Peña Recreativa SF (B) - UE Castelldefels (E)",
-    "start": "2026-12-20T15:00:00+01:00",
-    "end": "2026-12-20T16:40:00+01:00",
-    "description": "Competició esportiva: Futbol Cadet S15 Masculí Peña Recreativa SF (B) - UE Castelldefels (E)\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369154",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
+    "id": "santfeliu-3369817@agenda.santfeliu.local",
+    "title": "Bàsquet Cadet Masculí CB Santfeliuenc (Blau) - CB Tarragona",
+    "start": "2026-12-20T16:00:00+01:00",
+    "end": "2026-12-20T17:30:00+01:00",
+    "description": "Competició esportiva: Bàsquet Cadet Masculí CB Santfeliuenc (Blau) - CB Tarragona\n\nTipus: Competició esportiva\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369817",
+    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
+    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
+    "address": "Rbla. Marquesa de Castellbell 0017 BX",
     "type": "Competició esportiva",
     "free": "",
     "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3369154"
+    "url": "https://www.santfeliu.cat/esdeveniment/3369817"
   },
   {
     "id": "santfeliu-3368277@agenda.santfeliu.local",
@@ -894,6 +894,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3368898"
+  },
+  {
+    "id": "santfeliu-3369934@agenda.santfeliu.local",
+    "title": "Handbol Cadet Masculí Club Handbol Sant Llorenç (Vermell) - H Virolai",
+    "start": "2026-12-20T17:00:00+01:00",
+    "end": "2026-12-20T18:00:00+01:00",
+    "description": "Competició esportiva: Handbol Cadet Masculí Club Handbol Sant Llorenç (Vermell) - H Virolai\n\nTipus: Competició esportiva\nLloc: Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369934",
+    "location": "Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004",
+    "locationName": "Pavelló Municipal d'Esports Andrey Xepkin",
+    "address": "C. Mataró 0004",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3369934"
   },
   {
     "id": "santfeliu-3368278@agenda.santfeliu.local",
@@ -939,10 +953,10 @@
   },
   {
     "id": "santfeliu-3368907@agenda.santfeliu.local",
-    "title": "Futbol sala Cadet Masculí Futsal SF (A) - PENDENT (A)",
+    "title": "Futbol sala Cadet Masculí Futsal SF (A) - Joventut Les Corts (A)",
     "start": "2026-12-20T20:00:00+01:00",
     "end": "2026-12-20T21:00:00+01:00",
-    "description": "Competició esportiva: Futbol sala Cadet Masculí Futsal SF (A) - PENDENT (A)\n\nTipus: Competició esportiva\nLloc: Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368907",
+    "description": "Competició esportiva: Futbol sala Cadet Masculí Futsal SF (A) - Joventut Les Corts (A)\n\nTipus: Competició esportiva\nLloc: Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368907",
     "location": "Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004",
     "locationName": "Pavelló Municipal d'Esports Andrey Xepkin",
     "address": "C. Mataró 0004",
@@ -1930,5 +1944,19 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339725"
+  },
+  {
+    "id": "santfeliu-3337392@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)",
+    "start": "2027-02-15T17:15:00+01:00",
+    "end": "2027-02-15T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3337392",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3337392"
   }
 ]
