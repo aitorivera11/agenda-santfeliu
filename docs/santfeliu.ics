@@ -5,585 +5,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:Agenda Sant Feliu
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Bàsquet Premini Masculí CB Santfeliuenc (Blanc) - Vedruna Gràci
- a (Verd)
-DTSTART;TZID=Europe/Madrid:20261219T084500
-DTEND;TZID=Europe/Madrid:20261219T101500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368930@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Bàsquet Premini Masculí CB Santfeliue
- nc (Blanc) - Vedruna Gràcia (Verd)\n\nTipus: Competició esportiva\nLloc:
-  Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de
-  Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368
- 930
-LOCATION:Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de
-  Castellbell 0017 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368930
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Infantil S14 Masculí Santfeliuenc FC (A) - CD Fontsanta Fa
- tjó (A)
-DTSTART;TZID=Europe/Madrid:20261219T090000
-DTEND;TZID=Europe/Madrid:20261219T103000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368880@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Infantil S14 Masculí Santfeliue
- nc FC (A) - CD Fontsanta Fatjó (A)\n\nTipus: Competició esportiva\nLloc:
-  Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç
- : https://www.santfeliu.cat/esdeveniment/3368880
-LOCATION:Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368880
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Handbol Prebenjamí Mixt Club Handbol Sant Llorenç (Negre) - H Ca
- stelldefels
-DTSTART;TZID=Europe/Madrid:20261219T090000
-DTEND;TZID=Europe/Madrid:20261219T100000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368917@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Handbol Prebenjamí Mixt Club Handbol S
- ant Llorenç (Negre) - H Castelldefels\n\nTipus: Competició esportiva\nLl
- oc: Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\n
- Enllaç: https://www.santfeliu.cat/esdeveniment/3368917
-LOCATION:Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368917
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Handbol Prebenjamí Mixt Club Handbol Sant Llorenç (Vermell) - H 
- Castelldefels
-DTSTART;TZID=Europe/Madrid:20261219T090000
-DTEND;TZID=Europe/Madrid:20261219T100000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368916@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Handbol Prebenjamí Mixt Club Handbol S
- ant Llorenç (Vermell) - H Castelldefels\n\nTipus: Competició esportiva\n
- Lloc: Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004
- \nEnllaç: https://www.santfeliu.cat/esdeveniment/3368916
-LOCATION:Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368916
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Voleibol Infantil Femení Club Voleibol SF (Blanc) - CV Les Franqu
- eses
-DTSTART;TZID=Europe/Madrid:20261219T090000
-DTEND;TZID=Europe/Madrid:20261219T110000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368273@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Voleibol Infantil Femení Club Voleibol
-  SF (Blanc) - CV Les Franqueses\n\nTipus: Competició esportiva\nLloc: Pav
- elló Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnl
- laç: https://www.santfeliu.cat/esdeveniment/3368273
-LOCATION:Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368273
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Waterpolo Juvenil Masculí Club Natació SF - CN Mataró
-DTSTART;TZID=Europe/Madrid:20261219T090000
-DTEND;TZID=Europe/Madrid:20261219T100000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368848@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Waterpolo Juvenil Masculí Club Nataci
- ó SF - CN Mataró\n\nTipus: Competició esportiva\nLloc: Complex Municipa
- l de Piscines\nAdreça: C. Verge de Montserrat 0002 BX\nEnllaç: https://w
- ww.santfeliu.cat/esdeveniment/3368848
-LOCATION:Complex Municipal de Piscines - C. Verge de Montserrat 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368848
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Aleví S11 Masculí Peña Recreativa SF (A) - Agrup. Sant A
- ndreu de la Barca (A)
-DTSTART;TZID=Europe/Madrid:20261219T100000
-DTEND;TZID=Europe/Madrid:20261219T113000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369024@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Aleví S11 Masculí Peña Recrea
- tiva SF (A) - Agrup. Sant Andreu de la Barca (A)\n\nTipus: Competició esp
- ortiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Mart
- í Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369024
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369024
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Aleví S11 Masculí Peña Recreativa SF (C) - CD Almeda (B)
-DTSTART;TZID=Europe/Madrid:20261219T100000
-DTEND;TZID=Europe/Madrid:20261219T113000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369026@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Aleví S11 Masculí Peña Recrea
- tiva SF (C) - CD Almeda (B)\n\nTipus: Competició esportiva\nLloc: Camp de
-  Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnl
- laç: https://www.santfeliu.cat/esdeveniment/3369026
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol sala Aleví Mixt Virsa - Bon Salvador (Blau)
-DTSTART;TZID=Europe/Madrid:20261219T100000
-DTEND;TZID=Europe/Madrid:20261219T110000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368921@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol sala Aleví Mixt Virsa - Bon Sal
- vador (Blau)\n\nTipus: Competició esportiva\nLloc: Pista Exterior PME And
- rey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.santfeliu.cat/e
- sdeveniment/3368921
-LOCATION:Pista Exterior PME Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368921
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Handbol Aleví Masculí Club Handbol Sant Llorenç (Vermell) - H B
- anyoles
-DTSTART;TZID=Europe/Madrid:20261219T101000
-DTEND;TZID=Europe/Madrid:20261219T111000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368918@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Handbol Aleví Masculí Club Handbol Sa
- nt Llorenç (Vermell) - H Banyoles\n\nTipus: Competició esportiva\nLloc: 
- Pavelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnll
- aç: https://www.santfeliu.cat/esdeveniment/3368918
-LOCATION:Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368918
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bàsquet Mini Masculí CB Santfeliuenc (Blau) - SE Casal Vilafranc
- a (Vermell)
-DTSTART;TZID=Europe/Madrid:20261219T101500
-DTEND;TZID=Europe/Madrid:20261219T114500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368932@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Bàsquet Mini Masculí CB Santfeliuenc 
- (Blau) - SE Casal Vilafranca (Vermell)\n\nTipus: Competició esportiva\nLl
- oc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa
-  de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3
- 368932
-LOCATION:Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de
-  Castellbell 0017 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368932
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Aleví S12 Masculí Santfeliuenc FC (A) - AF Sant Vicenç d
- els Horts (B)
-DTSTART;TZID=Europe/Madrid:20261219T103000
-DTEND;TZID=Europe/Madrid:20261219T114500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368881@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Aleví S12 Masculí Santfeliuenc
-  FC (A) - AF Sant Vicenç dels Horts (B)\n\nTipus: Competició esportiva\n
- Lloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEn
- llaç: https://www.santfeliu.cat/esdeveniment/3368881
-LOCATION:Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368881
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Benjamí S10 Masculí Santfeliuenc FC (A) - FC Sant Joan De
- spí San Pancracio (A)
-DTSTART;TZID=Europe/Madrid:20261219T103000
-DTEND;TZID=Europe/Madrid:20261219T114500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368882@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Benjamí S10 Masculí Santfeliue
- nc FC (A) - FC Sant Joan Despí San Pancracio (A)\n\nTipus: Competició es
- portiva\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 00
- 02 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368882
-LOCATION:Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368882
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol sala Benjamí Mixt Virsa (Blanc) - Pedagogium Cos (Blau)
-DTSTART;TZID=Europe/Madrid:20261219T110000
-DTEND;TZID=Europe/Madrid:20261219T120000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368922@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol sala Benjamí Mixt Virsa (Blanc)
-  - Pedagogium Cos (Blau)\n\nTipus: Competició esportiva\nLloc: Pista Exte
- rior PME Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: https://www.san
- tfeliu.cat/esdeveniment/3368922
-LOCATION:Pista Exterior PME Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368922
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Voleibol Cadet Femení Club Voleibol SF (Blanc) - CV Barberà (C)
-DTSTART;TZID=Europe/Madrid:20261219T110000
-DTEND;TZID=Europe/Madrid:20261219T130000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368274@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Voleibol Cadet Femení Club Voleibol SF
-  (Blanc) - CV Barberà (C)\n\nTipus: Competició esportiva\nLloc: Pavelló
-  Escolar Esportiu Escola Pau Vila\nAdreça: C. Mas Lluí 0011 BX\nEnllaç:
-  https://www.santfeliu.cat/esdeveniment/3368274
-LOCATION:Pavelló Escolar Esportiu Escola Pau Vila - C. Mas Lluí 0011 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368274
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Benjamí S10 Masculí Peña Recreativa SF (C) - Escola Espo
- rtiva Llor (B)
-DTSTART;TZID=Europe/Madrid:20261219T113000
-DTEND;TZID=Europe/Madrid:20261219T124500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369028@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Benjamí S10 Masculí Peña Recr
- eativa SF (C) - Escola Esportiva Llor (B)\n\nTipus: Competició esportiva
- \nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Dur
- an 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369028
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369028
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Prebenjamí S8 Masculí Peña Recreativa SF (B) - UE Sant I
- ldefons (A)
-DTSTART;TZID=Europe/Madrid:20261219T113000
-DTEND;TZID=Europe/Madrid:20261219T124500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369033@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Prebenjamí S8 Masculí Peña Re
- creativa SF (B) - UE Sant Ildefons (A)\n\nTipus: Competició esportiva\nLl
- oc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0
- 002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369033
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369033
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol sala Cadet Masculí Futsal SF (B) - Atlètic Les Corts Futs
- al (B)
-DTSTART;TZID=Europe/Madrid:20261219T114000
-DTEND;TZID=Europe/Madrid:20261219T124000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368900@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol sala Cadet Masculí Futsal SF (B
- ) - Atlètic Les Corts Futsal (B)\n\nTipus: Competició esportiva\nLloc: P
- avelló Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnlla
- ç: https://www.santfeliu.cat/esdeveniment/3368900
-LOCATION:Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368900
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bàsquet Premini Masculí CB Santfeliuenc (Blau) - CB Granollers (
- 1)
-DTSTART;TZID=Europe/Madrid:20261219T114500
-DTEND;TZID=Europe/Madrid:20261219T131500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368934@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Bàsquet Premini Masculí CB Santfeliue
- nc (Blau) - CB Granollers (1)\n\nTipus: Competició esportiva\nLloc: Palau
-  Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Caste
- llbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368934
-LOCATION:Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de
-  Castellbell 0017 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368934
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Activitat familiar El rescat de la màgia del Nadal
-DTSTART;TZID=Europe/Madrid:20261219T120000
-DTEND;TZID=Europe/Madrid:20261219T130000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3363662@agenda.santfeliu.local
-DESCRIPTION:Activitats Literàries: Activitat familiar El rescat de la mà
- gia del Nadal\n\nLa idea és fer una sèrie de reptes nadalencs: Un repte 
- és inventar un follet ajudant del Pare Noel que formarà part d'un club s
- ecret de follets. Un altre serà crear una estrella de cartolina en la qua
- l s'escriu un desig nadalenc. I per finalitzar El gran desafiament del Pol
-  Nord: resoldre uns passatemps (rimes trobar diferències..). Una cop reso
- lts tots els reptes els participants guanyaràn un petit detall nadalenc. 
- A càrrec de: Pilar Jiménez Inscripcions: Entrada lliure Edat recomanada:
-  de 6 a 8 anys\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig 
- - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç:
-  https://www.santfeliu.cat/esdeveniment/3363662
-LOCATION:Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 
- 0003 BX 02
-URL:https://www.santfeliu.cat/esdeveniment/3363662
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Juvenil Masculí Santfeliuenc FC (B) - F Atlètic Sant Just
-  (A)
-DTSTART;TZID=Europe/Madrid:20261219T120000
-DTEND;TZID=Europe/Madrid:20261219T140000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368883@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Juvenil Masculí Santfeliuenc FC
-  (B) - F Atlètic Sant Just (A)\n\nTipus: Competició esportiva\nLloc: Cam
- p de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: ht
- tps://www.santfeliu.cat/esdeveniment/3368883
-LOCATION:Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368883
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CONCERT DE NADAL - CONJUNT DE CORDES DE PETITS A L'AUDITORI
-DTSTART;TZID=Europe/Madrid:20261219T130000
-DTEND;TZID=Europe/Madrid:20261219T133000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369005@agenda.santfeliu.local
-DESCRIPTION:Concerts i audicions musicals: CONCERT DE NADAL - CONJUNT DE C
- ORDES DE PETITS A L'AUDITORI\n\nCONCERT DE NADAL. CONJUNT DE CORDES DE PET
- ITS\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Audito
- ri\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdev
- eniment/3369005
-LOCATION:Palau Falguera - Auditori - C. Falguera 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3369005
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Infantil S14 Masculí Peña Recreativa SF (B) - CD Almeda (
- B)
-DTSTART;TZID=Europe/Madrid:20261219T130000
-DTEND;TZID=Europe/Madrid:20261219T143000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369035@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Infantil S14 Masculí Peña Recr
- eativa SF (B) - CD Almeda (B)\n\nTipus: Competició esportiva\nLloc: Camp 
- de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nE
- nllaç: https://www.santfeliu.cat/esdeveniment/3369035
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369035
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bàsquet Infantil Masculí CB Santfeliuenc - SE Casal Vilafranca (
- A)
-DTSTART;TZID=Europe/Madrid:20261219T131500
-DTEND;TZID=Europe/Madrid:20261219T144500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368935@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Bàsquet Infantil Masculí CB Santfeliu
- enc - SE Casal Vilafranca (A)\n\nTipus: Competició esportiva\nLloc: Palau
-  Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Caste
- llbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368935
-LOCATION:Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de
-  Castellbell 0017 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368935
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CONCERT DE LES CORALS A LES ESCALES DEL PALAU FALGUERA
-DTSTART;TZID=Europe/Madrid:20261219T133000
-DTEND;TZID=Europe/Madrid:20261219T140000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368265@agenda.santfeliu.local
-DESCRIPTION:Concerts i audicions musicals: CONCERT DE LES CORALS A LES ESC
- ALES DEL PALAU FALGUERA\n\nCONCERT CORAL DE NADAL A LES TERRASSES DEL PALA
- U FALGUERA\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera -
-  Terrasses de les Sales Nobles\nAdreça: C. Falguera 0002 BX\nEnllaç: htt
- ps://www.santfeliu.cat/esdeveniment/3368265
-LOCATION:Palau Falguera - Terrasses de les Sales Nobles - C. Falguera 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3368265
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Infantil S13 Masculí Peña Recreativa SF (B) - F Atlètic 
- Sant Just (E)
-DTSTART;TZID=Europe/Madrid:20261219T143000
-DTEND;TZID=Europe/Madrid:20261219T160000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369037@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Infantil S13 Masculí Peña Recr
- eativa SF (B) - F Atlètic Sant Just (E)\n\nTipus: Competició esportiva\n
- Lloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran
-  0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369037
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369037
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Waterpolo Cadet Femení Club Natació SF - CN Terrassa
-DTSTART;TZID=Europe/Madrid:20261219T150000
-DTEND;TZID=Europe/Madrid:20261219T160000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368849@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Waterpolo Cadet Femení Club Natació S
- F - CN Terrassa\n\nTipus: Competició esportiva\nLloc: Complex Municipal d
- e Piscines\nAdreça: C. Verge de Montserrat 0002 BX\nEnllaç: https://www.
- santfeliu.cat/esdeveniment/3368849
-LOCATION:Complex Municipal de Piscines - C. Verge de Montserrat 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368849
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Veterans Masculí Penya Blanc Blava SF - UE Sant Ildefons
-DTSTART;TZID=Europe/Madrid:20261219T153000
-DTEND;TZID=Europe/Madrid:20261219T173000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3336737@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Veterans Masculí Penya Blanc Bl
- ava SF - UE Sant Ildefons\n\nTipus: Competició esportiva\nLloc: Camp de F
- utbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://
- www.santfeliu.cat/esdeveniment/3336737
-LOCATION:Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3336737
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bàsquet Júnior Masculí CB Santfeliuenc - CB Boet Mataró
-DTSTART;TZID=Europe/Madrid:20261219T160000
-DTEND;TZID=Europe/Madrid:20261219T173000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369816@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Bàsquet Júnior Masculí CB Santfeliue
- nc - CB Boet Mataró\n\nTipus: Competició esportiva\nLloc: Palau Municipa
- l d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 00
- 17 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369816
-LOCATION:Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de
-  Castellbell 0017 BX
-URL:https://www.santfeliu.cat/esdeveniment/3369816
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Cadet S16 Masculí Peña Recreativa SF (B) - CF Molins de R
- ei (A)
-DTSTART;TZID=Europe/Madrid:20261219T160000
-DTEND;TZID=Europe/Madrid:20261219T174000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369038@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Cadet S16 Masculí Peña Recreat
- iva SF (B) - CF Molins de Rei (A)\n\nTipus: Competició esportiva\nLloc: C
- amp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 B
- X\nEnllaç: https://www.santfeliu.cat/esdeveniment/3369038
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369038
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Arribada del pare Noel a la Plaça de la Salut
-DTSTART;TZID=Europe/Madrid:20261219T170000
-DTEND;TZID=Europe/Madrid:20261219T210000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368615@agenda.santfeliu.local
-DESCRIPTION:Festes populars i tradicionals: Arribada del pare Noel a la Pl
- aça de la Salut\n\n-Actuacions de balls i veu a càrrec de l'escola Krine
- a Crew de Sant Feliu -Xocolatada a càrrec de Voluntaris de Sant Feliu -Ar
- ribada del pare Noel Organitzat per l'AAVV. del Barri de la Salut\n\nTipus
- : Festes populars i tradicionals\nAdreça: Pl. Salut\nEnllaç: https://www
- .santfeliu.cat/esdeveniment/3368615
-LOCATION:Pl. Salut
-URL:https://www.santfeliu.cat/esdeveniment/3368615
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol sala Juvenil Masculí Futsal SF (C) - CFS Sant climent (A)
-DTSTART;TZID=Europe/Madrid:20261219T173000
-DTEND;TZID=Europe/Madrid:20261219T183000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368901@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol sala Juvenil Masculí Futsal SF 
- (C) - CFS Sant climent (A)\n\nTipus: Competició esportiva\nLloc: Pavelló
-  Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: htt
- ps://www.santfeliu.cat/esdeveniment/3368901
-LOCATION:Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368901
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bàsquet Sènior Femení CB Santfeliuenc - Joventut Les Corts
-DTSTART;TZID=Europe/Madrid:20261219T180000
-DTEND;TZID=Europe/Madrid:20261219T193000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368937@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Bàsquet Sènior Femení CB Santfeliuen
- c - Joventut Les Corts\n\nCopa Catalunya\n\nTipus: Competició esportiva\n
- Lloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marque
- sa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment
- /3368937
-LOCATION:Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de
-  Castellbell 0017 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368937
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Cadet S16 Masculí Santfeliuenc FC (A) - UD Marianao Poblet
-  (A)
-DTSTART;TZID=Europe/Madrid:20261219T180000
-DTEND;TZID=Europe/Madrid:20261219T200000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368884@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Cadet S16 Masculí Santfeliuenc 
- FC (A) - UD Marianao Poblet (A)\n\nTipus: Competició esportiva\nLloc: Cam
- p de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: ht
- tps://www.santfeliu.cat/esdeveniment/3368884
-LOCATION:Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368884
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Infantil S13 Masculí Peña Recreativa SF (A) - FC Sant Joa
- n Despí San Pancracio (A)
-DTSTART;TZID=Europe/Madrid:20261219T180000
-DTEND;TZID=Europe/Madrid:20261219T194000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369091@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Infantil S13 Masculí Peña Recr
- eativa SF (A) - FC Sant Joan Despí San Pancracio (A)\n\nTipus: Competici
- ó esportiva\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reveren
- d Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/33
- 69091
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369091
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol sala Sènior Masculí Futsal SF (A) - Gavà LR Team FS (A)
-DTSTART;TZID=Europe/Madrid:20261219T190000
-DTEND;TZID=Europe/Madrid:20261219T200000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368902@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol sala Sènior Masculí Futsal SF 
- (A) - Gavà LR Team FS (A)\n\nTipus: Competició esportiva\nLloc: Pavelló
-  Municipal d'Esports Andrey Xepkin\nAdreça: C. Mataró 0004\nEnllaç: htt
- ps://www.santfeliu.cat/esdeveniment/3368902
-LOCATION:Pavelló Municipal d'Esports Andrey Xepkin - C. Mataró 0004
-URL:https://www.santfeliu.cat/esdeveniment/3368902
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bàsquet Júnior Femení CB Santfeliuenc - CB Montpredrós
-DTSTART;TZID=Europe/Madrid:20261219T194500
-DTEND;TZID=Europe/Madrid:20261219T211500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368938@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Bàsquet Júnior Femení CB Santfeliuen
- c - CB Montpredrós\n\nTipus: Competició esportiva\nLloc: Palau Municipal
-  d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 001
- 7 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368938
-LOCATION:Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de
-  Castellbell 0017 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368938
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Waterpolo Cadet Masculí Club Natació SF - CN Terrassa
-DTSTART;TZID=Europe/Madrid:20261219T194500
-DTEND;TZID=Europe/Madrid:20261219T204500
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368850@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Waterpolo Cadet Masculí Club Natació 
- SF - CN Terrassa\n\nTipus: Competició esportiva\nLloc: Complex Municipal 
- de Piscines\nAdreça: C. Verge de Montserrat 0002 BX\nEnllaç: https://www
- .santfeliu.cat/esdeveniment/3368850
-LOCATION:Complex Municipal de Piscines - C. Verge de Montserrat 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368850
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futbol Juvenil Masculí Peña Recreativa SF (A) - Escola F Gavà (
- B)
-DTSTART;TZID=Europe/Madrid:20261219T200000
-DTEND;TZID=Europe/Madrid:20261219T220000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3369092@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Futbol Juvenil Masculí Peña Recreativ
- a SF (A) - Escola F Gavà (B)\n\nTipus: Competició esportiva\nLloc: Camp 
- de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nE
- nllaç: https://www.santfeliu.cat/esdeveniment/3369092
-LOCATION:Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002
-  BX
-URL:https://www.santfeliu.cat/esdeveniment/3369092
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Waterpolo Absolut Masculí Club Natació SF (B) - CN Rubí (B)
-DTSTART;TZID=Europe/Madrid:20261219T210000
-DTEND;TZID=Europe/Madrid:20261219T220000
-DTSTAMP:20261218T102855Z
-UID:santfeliu-3368851@agenda.santfeliu.local
-DESCRIPTION:Competició esportiva: Waterpolo Absolut Masculí Club Nataci
- ó SF (B) - CN Rubí (B)\n\nTipus: Competició esportiva\nLloc: Complex Mu
- nicipal de Piscines\nAdreça: C. Verge de Montserrat 0002 BX\nEnllaç: htt
- ps://www.santfeliu.cat/esdeveniment/3368851
-LOCATION:Complex Municipal de Piscines - C. Verge de Montserrat 0002 BX
-URL:https://www.santfeliu.cat/esdeveniment/3368851
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bàsquet Premini Femení CB Santfeliuenc - CBF Cerdanyola (Verd)
 DTSTART;TZID=Europe/Madrid:20261220T084500
 DTEND;TZID=Europe/Madrid:20261220T101500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368939@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Bàsquet Premini Femení CB Santfeliuen
  c - CBF Cerdanyola (Verd)\n\nTipus: Competició esportiva\nLloc: Palau Mun
@@ -597,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol Aleví S11 Masculí Santfeliuenc FC (B) - UE Torrelles (A)
 DTSTART;TZID=Europe/Madrid:20261220T090000
 DTEND;TZID=Europe/Madrid:20261220T103000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368889@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Aleví S11 Masculí Santfeliuenc
   FC (B) - UE Torrelles (A)\n\nTipus: Competició esportiva\nLloc: Camp de 
@@ -610,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol Benjamí S9 Masculí Santfeliuenc FC (B) - CF Pallejà (B)
 DTSTART;TZID=Europe/Madrid:20261220T090000
 DTEND;TZID=Europe/Madrid:20261220T103000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368891@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Benjamí S9 Masculí Santfeliuen
  c FC (B) - CF Pallejà (B)\n\nTipus: Competició esportiva\nLloc: Camp de 
@@ -624,7 +49,7 @@ SUMMARY:Handbol Infantil Femení Club Handbol Sant Llorenç (Negre) - H Co
  operativa Sant Boi
 DTSTART;TZID=Europe/Madrid:20261220T090000
 DTEND;TZID=Europe/Madrid:20261220T100000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368911@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Handbol Infantil Femení Club Handbol S
  ant Llorenç (Negre) - H Cooperativa Sant Boi\n\nTipus: Competició esport
@@ -637,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol Aleví Femení Peña Recreativa SF (A) - CD Ribes (B)
 DTSTART;TZID=Europe/Madrid:20261220T100000
 DTEND;TZID=Europe/Madrid:20261220T113000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3369149@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Aleví Femení Peña Recreativa 
  SF (A) - CD Ribes (B)\n\nTipus: Competició esportiva\nLloc: Camp de Futbo
@@ -652,7 +77,7 @@ SUMMARY:Futbol Aleví S12 Masculí Peña Recreativa SF (B) - UD Sector Mon
  tserratina (B)
 DTSTART;TZID=Europe/Madrid:20261220T100000
 DTEND;TZID=Europe/Madrid:20261220T113000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3369144@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Aleví S12 Masculí Peña Recrea
  tiva SF (B) - UD Sector Montserratina (B)\n\nTipus: Competició esportiva
@@ -666,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:Bàsquet Mini Masculí CB Santfeliuenc - JAC Sants Barcelona (1)
 DTSTART;TZID=Europe/Madrid:20261220T101500
 DTEND;TZID=Europe/Madrid:20261220T114500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368940@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Bàsquet Mini Masculí CB Santfeliuenc 
  - JAC Sants Barcelona (1)\n\nTipus: Competició esportiva\nLloc: Palau Mun
@@ -680,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Handbol Special Mixt Club Handbol Sant Llorenç - H Molins
 DTSTART;TZID=Europe/Madrid:20261220T101500
 DTEND;TZID=Europe/Madrid:20261220T111500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368909@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Handbol Special Mixt Club Handbol Sant 
  Llorenç - H Molins\n\nTipus: Competició esportiva\nLloc: Pavelló Munici
@@ -694,7 +119,7 @@ SUMMARY:Futbol Infantil S13 Masculí Santfeliuenc FC (C) - UD Viladecans (
  C)
 DTSTART;TZID=Europe/Madrid:20261220T103000
 DTEND;TZID=Europe/Madrid:20261220T120000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368894@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Infantil S13 Masculí Santfeliue
  nc FC (C) - UD Viladecans (C)\n\nTipus: Competició esportiva\nLloc: Camp 
@@ -708,7 +133,7 @@ SUMMARY:Futbol Aleví S12 Masculí Peña Recreativa SF (D) - Agrup. Sant A
  ndreu de la Barca (B)
 DTSTART;TZID=Europe/Madrid:20261220T113000
 DTEND;TZID=Europe/Madrid:20261220T124500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3369151@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Aleví S12 Masculí Peña Recrea
  tiva SF (D) - Agrup. Sant Andreu de la Barca (B)\n\nTipus: Competició esp
@@ -723,7 +148,7 @@ SUMMARY:Futbol Benjamí S9 Masculí Peña Recreativa SF (A) - CF Terlenka
  Barcelonista (A)
 DTSTART;TZID=Europe/Madrid:20261220T113000
 DTEND;TZID=Europe/Madrid:20261220T124500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3369152@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Benjamí S9 Masculí Peña Recre
  ativa SF (A) - CF Terlenka Barcelonista (A)\n\nTipus: Competició esportiv
@@ -737,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:Handbol Infantil Masculí Club Handbol Sant Llorenç - H Cornellà
 DTSTART;TZID=Europe/Madrid:20261220T113000
 DTEND;TZID=Europe/Madrid:20261220T123000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368910@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Handbol Infantil Masculí Club Handbol 
  Sant Llorenç - H Cornellà\n\nTipus: Competició esportiva\nLloc: Pavell
@@ -750,7 +175,7 @@ BEGIN:VEVENT
 SUMMARY:Bàsquet Mini Femení CB Santfeliuenc (Blanc) - JET Terrassa
 DTSTART;TZID=Europe/Madrid:20261220T114500
 DTEND;TZID=Europe/Madrid:20261220T131500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368941@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Bàsquet Mini Femení CB Santfeliuenc (
  Blanc) - JET Terrassa\n\nTipus: Competició esportiva\nLloc: Palau Municip
@@ -765,7 +190,7 @@ SUMMARY:Futbol Juvenil Masculí Santfeliuenc FC (A) - C Gimnàstic Tarrago
  na (B)
 DTSTART;TZID=Europe/Madrid:20261220T120000
 DTEND;TZID=Europe/Madrid:20261220T140000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368896@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Juvenil Masculí Santfeliuenc FC
   (A) - C Gimnàstic Tarragona (B)\n\nTipus: Competició esportiva\nLloc: C
@@ -778,7 +203,7 @@ BEGIN:VEVENT
 SUMMARY:Waterpolo Juvenil Masculí Club Natació SF - CN Barceloneta
 DTSTART;TZID=Europe/Madrid:20261220T124500
 DTEND;TZID=Europe/Madrid:20261220T134500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368853@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Waterpolo Juvenil Masculí Club Nataci
  ó SF - CN Barceloneta\n\nTipus: Competició esportiva\nLloc: Complex Muni
@@ -792,7 +217,7 @@ SUMMARY:Futbol Cadet S15 Masculí Peña Recreativa SF (B) - UE Castelldefe
  ls (E)
 DTSTART;TZID=Europe/Madrid:20261220T130000
 DTEND;TZID=Europe/Madrid:20261220T144000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3369154@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Cadet S15 Masculí Peña Recreat
  iva SF (B) - UE Castelldefels (E)\n\nTipus: Competició esportiva\nLloc: C
@@ -806,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:Handbol Juvenil Masculí Club Handbol Sant Llorenç - H Gavà
 DTSTART;TZID=Europe/Madrid:20261220T130000
 DTEND;TZID=Europe/Madrid:20261220T140000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368915@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Handbol Juvenil Masculí Club Handbol S
  ant Llorenç - H Gavà\n\nTipus: Competició esportiva\nLloc: Pavelló Mun
@@ -820,7 +245,7 @@ SUMMARY:Voleibol Infantil Femení Club Voleibol SF (Blau) - CV Molins (Bla
  nc)
 DTSTART;TZID=Europe/Madrid:20261220T130000
 DTEND;TZID=Europe/Madrid:20261220T143000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368275@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Voleibol Infantil Femení Club Voleibol
   SF (Blau) - CV Molins (Blanc)\n\nTipus: Competició esportiva\nLloc: Pave
@@ -833,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:Bàsquet Cadet Masculí CB Santfeliuenc (Blanc) - CB Cornellà (A)
 DTSTART;TZID=Europe/Madrid:20261220T133000
 DTEND;TZID=Europe/Madrid:20261220T150000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368943@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Bàsquet Cadet Masculí CB Santfeliuenc
   (Blanc) - CB Cornellà (A)\n\nTipus: Competició esportiva\nLloc: Palau M
@@ -847,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol Cadet S15 Masculí Santfeliuenc FC (A) - FC Sant Cugat (B)
 DTSTART;TZID=Europe/Madrid:20261220T140000
 DTEND;TZID=Europe/Madrid:20261220T154000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368897@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Cadet S15 Masculí Santfeliuenc 
  FC (A) - FC Sant Cugat (B)\n\nTipus: Competició esportiva\nLloc: Camp de 
@@ -860,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:Voleibol Juvenil Masculí Club Voleibol SF - CV Mataró (B)
 DTSTART;TZID=Europe/Madrid:20261220T143000
 DTEND;TZID=Europe/Madrid:20261220T160000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368276@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Voleibol Juvenil Masculí Club Voleibol
   SF - CV Mataró (B)\n\nTipus: Competició esportiva\nLloc: Pavelló Escol
@@ -873,7 +298,7 @@ BEGIN:VEVENT
 SUMMARY:Bàsquet Cadet Masculí CB Santfeliuenc (Blau) - CB Tarragona
 DTSTART;TZID=Europe/Madrid:20261220T160000
 DTEND;TZID=Europe/Madrid:20261220T173000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3369817@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Bàsquet Cadet Masculí CB Santfeliuenc
   (Blau) - CB Tarragona\n\nTipus: Competició esportiva\nLloc: Palau Munici
@@ -887,7 +312,7 @@ BEGIN:VEVENT
 SUMMARY:Voleibol Sènior Femení Club Voleibol SF (Blanc) - CV Viladecans
 DTSTART;TZID=Europe/Madrid:20261220T161500
 DTEND;TZID=Europe/Madrid:20261220T180000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368277@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Voleibol Sènior Femení Club Voleibol 
  SF (Blanc) - CV Viladecans\n\nTipus: Competició esportiva\nLloc: Pavelló
@@ -901,7 +326,7 @@ SUMMARY:Futbol Amateur Masculí Penya Blanc Blava SF (A) - Penya Barceloni
  sta Sant Vicenç dels Horts (B)
 DTSTART;TZID=Europe/Madrid:20261220T170000
 DTEND;TZID=Europe/Madrid:20261220T190000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368898@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Amateur Masculí Penya Blanc Bla
  va SF (A) - Penya Barcelonista Sant Vicenç dels Horts (B)\n\nTipus: Compe
@@ -915,7 +340,7 @@ SUMMARY:Handbol Cadet Masculí Club Handbol Sant Llorenç (Vermell) - H Vi
  rolai
 DTSTART;TZID=Europe/Madrid:20261220T170000
 DTEND;TZID=Europe/Madrid:20261220T180000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3369934@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Handbol Cadet Masculí Club Handbol San
  t Llorenç (Vermell) - H Virolai\n\nTipus: Competició esportiva\nLloc: Pa
@@ -929,7 +354,7 @@ SUMMARY:Voleibol Sènior Masculí Club Voleibol SF (Blanc) - AE Sàndor (B
  )
 DTSTART;TZID=Europe/Madrid:20261220T180000
 DTEND;TZID=Europe/Madrid:20261220T200000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368278@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Voleibol Sènior Masculí Club Voleibol
   SF (Blanc) - AE Sàndor (B)\n\nTipus: Competició esportiva\nLloc: Pavell
@@ -943,7 +368,7 @@ SUMMARY:Futbol sala Infantil Masculí Futsal SF (A) - FS Sant Vicenç dels
   Horts (A)
 DTSTART;TZID=Europe/Madrid:20261220T184000
 DTEND;TZID=Europe/Madrid:20261220T194000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368905@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol sala Infantil Masculí Futsal SF
   (A) - FS Sant Vicenç dels Horts (A)\n\nTipus: Competició esportiva\nLlo
@@ -957,7 +382,7 @@ SUMMARY:Futbol Amateur Masculí Penya Barcelonista SF (A) - Peña Recreati
  va SF (A)
 DTSTART;TZID=Europe/Madrid:20261220T190000
 DTEND;TZID=Europe/Madrid:20261220T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368899@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Amateur Masculí Penya Barceloni
  sta SF (A) - Peña Recreativa SF (A)\n\nTipus: Competició esportiva\nLloc
@@ -970,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol sala Cadet Masculí Futsal SF (A) - Joventut Les Corts (A)
 DTSTART;TZID=Europe/Madrid:20261220T200000
 DTEND;TZID=Europe/Madrid:20261220T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368907@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol sala Cadet Masculí Futsal SF (A
  ) - Joventut Les Corts (A)\n\nTipus: Competició esportiva\nLloc: Pavelló
@@ -983,7 +408,7 @@ BEGIN:VEVENT
 SUMMARY:XMAS GAME ZONE
 DTSTART;TZID=Europe/Madrid:20261221T160000
 DTEND;TZID=Europe/Madrid:20261221T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364563@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Cas
  al de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 
@@ -996,7 +421,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20261221T171500
 DTEND;TZID=Europe/Madrid:20261221T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337380@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -1010,7 +435,7 @@ BEGIN:VEVENT
 SUMMARY:Taller infantil Som Coders
 DTSTART;TZID=Europe/Madrid:20261221T174500
 DTEND;TZID=Europe/Madrid:20261221T184500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3363648@agenda.santfeliu.local
 DESCRIPTION:Activitats Literàries: Taller infantil Som Coders\n\nSom Code
  rs és una xarxa de clubs de codi que neix dels barris i municipis per gar
@@ -1029,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:Rondes de lectures Metrópolis de Phillip Kerr
 DTSTART;TZID=Europe/Madrid:20261221T190000
 DTEND;TZID=Europe/Madrid:20261221T200000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3363663@agenda.santfeliu.local
 DESCRIPTION:Activitats Literàries: Rondes de lectures Metrópolis de Phil
  lip Kerr\n\nEl 1928 Berlín viu els seus últims dies de desenfrenament ab
@@ -1050,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:XMAS GAME ZONE
 DTSTART;TZID=Europe/Madrid:20261222T103000
 DTEND;TZID=Europe/Madrid:20261222T133000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364560@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Cas
  al de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 
@@ -1063,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:XMAS GAME ZONE
 DTSTART;TZID=Europe/Madrid:20261222T160000
 DTEND;TZID=Europe/Madrid:20261222T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364565@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Cas
  al de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 
@@ -1076,7 +501,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20261222T171500
 DTEND;TZID=Europe/Madrid:20261222T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339533@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -1090,7 +515,7 @@ BEGIN:VEVENT
 SUMMARY:Club de lectura en francès Adam Haberberg de Yasmina Reza
 DTSTART;TZID=Europe/Madrid:20261222T190000
 DTEND;TZID=Europe/Madrid:20261222T200000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3363664@agenda.santfeliu.local
 DESCRIPTION:Activitats Literàries: Club de lectura en francès Adam Haber
  berg de Yasmina Reza\n\nAdam Haberberg és un escriptor parisenc. Té 47 a
@@ -1110,7 +535,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20261222T191500
 DTEND;TZID=Europe/Madrid:20261222T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339585@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -1124,7 +549,7 @@ BEGIN:VEVENT
 SUMMARY:XMAS GAME ZONE
 DTSTART;TZID=Europe/Madrid:20261223T103000
 DTEND;TZID=Europe/Madrid:20261223T133000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364561@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Cas
  al de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 
@@ -1137,7 +562,7 @@ BEGIN:VEVENT
 SUMMARY:XMAS GAME ZONE
 DTSTART;TZID=Europe/Madrid:20261223T160000
 DTEND;TZID=Europe/Madrid:20261223T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364566@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Cas
  al de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 
@@ -1150,7 +575,7 @@ BEGIN:VEVENT
 SUMMARY:Taller familiar LEGO® Build the change
 DTSTART;TZID=Europe/Madrid:20261223T173000
 DTEND;TZID=Europe/Madrid:20261223T183000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3363665@agenda.santfeliu.local
 DESCRIPTION:Activitats Literàries: Taller familiar LEGO® Build the chang
  e\n\nUna activitat creativa i participativa on infants i famílies treball
@@ -1172,7 +597,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20261227T083000
 DTEND;TZID=Europe/Madrid:20261227T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356330@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -1186,7 +611,7 @@ BEGIN:VEVENT
 SUMMARY:1r Torneig de Futbol memorial Antonio Fajardo
 DTSTART;TZID=Europe/Madrid:20261227T113000
 DTEND;TZID=Europe/Madrid:20261227T140000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368348@agenda.santfeliu.local
 DESCRIPTION:Activitats Esportives: 1r Torneig de Futbol memorial Antonio F
  ajardo\n\nOrganitza: Penya Blanc Blava de Sant Feliu de Llobregat\n\nTipus
@@ -1200,7 +625,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261227T170000
 DTEND;TZID=Europe/Madrid:20261227T220000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356341@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -1214,7 +639,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20261228T083000
 DTEND;TZID=Europe/Madrid:20261228T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356333@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -1228,7 +653,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: FULL EQUIP
 DTSTART;TZID=Europe/Madrid:20261228T160000
 DTEND;TZID=Europe/Madrid:20261228T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364569@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: FULL EQUIP\n\nTipus: Nadal i rei
  s\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà
@@ -1241,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261228T170000
 DTEND;TZID=Europe/Madrid:20261228T220000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356342@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -1255,7 +680,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20261229T083000
 DTEND;TZID=Europe/Madrid:20261229T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356334@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -1269,7 +694,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: BINGO MUSICAL
 DTSTART;TZID=Europe/Madrid:20261229T160000
 DTEND;TZID=Europe/Madrid:20261229T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364570@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: BINGO MUSICAL\n\nTipus: Nadal i 
  reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laur
@@ -1282,7 +707,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261229T170000
 DTEND;TZID=Europe/Madrid:20261229T220000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356343@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -1296,7 +721,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: TALLER "PREPARA EL TEU COTILLÓ"
 DTSTART;TZID=Europe/Madrid:20261230T160000
 DTEND;TZID=Europe/Madrid:20261230T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364572@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: TALLER "PREPARA EL TEU COTILLÓ"
  \n\nTipus: Nadal i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\n
@@ -1310,7 +735,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261230T170000
 DTEND;TZID=Europe/Madrid:20261230T220000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356344@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -1324,7 +749,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: CINEMA NADALENC
 DTSTART;TZID=Europe/Madrid:20261231T100000
 DTEND;TZID=Europe/Madrid:20261231T130000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3364573@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: CINEMA NADALENC\n\nTipus: Nadal 
  i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. La
@@ -1338,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20270102T083000
 DTEND;TZID=Europe/Madrid:20270102T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3366388@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -1352,7 +777,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20270102T170000
 DTEND;TZID=Europe/Madrid:20270102T220000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356345@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -1366,7 +791,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20270103T083000
 DTEND;TZID=Europe/Madrid:20270103T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3366389@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -1380,7 +805,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20270103T170000
 DTEND;TZID=Europe/Madrid:20270103T220000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356346@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -1394,7 +819,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20270104T083000
 DTEND;TZID=Europe/Madrid:20270104T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3356335@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -1408,7 +833,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270111T171500
 DTEND;TZID=Europe/Madrid:20270111T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337382@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -1422,7 +847,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270112T171500
 DTEND;TZID=Europe/Madrid:20270112T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339536@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -1436,7 +861,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270112T191500
 DTEND;TZID=Europe/Madrid:20270112T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339586@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -1450,7 +875,7 @@ BEGIN:VEVENT
 SUMMARY:Campanya donació de sang
 DTSTART;TZID=Europe/Madrid:20270113T170000
 DTEND;TZID=Europe/Madrid:20270113T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368321@agenda.santfeliu.local
 DESCRIPTION:Campanya: Campanya donació de sang\n\nCampanya de donació de
   sang. de 17h a 21h. També fent reserva prèvia en donarsang@gencat.cat\n
@@ -1463,7 +888,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270113T171500
 DTEND;TZID=Europe/Madrid:20270113T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3340068@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -1477,7 +902,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270113T191500
 DTEND;TZID=Europe/Madrid:20270113T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339664@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -1490,7 +915,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270114T171500
 DTEND;TZID=Europe/Madrid:20270114T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3338255@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -1504,7 +929,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270114T191500
 DTEND;TZID=Europe/Madrid:20270114T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339716@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -1518,7 +943,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol Veterans Masculí Penya Blanc Blava SF - Sant Lluis
 DTSTART;TZID=Europe/Madrid:20270116T153000
 DTEND;TZID=Europe/Madrid:20270116T173000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3336738@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Veterans Masculí Penya Blanc Bl
  ava SF - Sant Lluis\n\nTipus: Competició esportiva\nLloc: Camp de Futbol 
@@ -1531,7 +956,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270118T171500
 DTEND;TZID=Europe/Madrid:20270118T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337386@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -1545,7 +970,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270119T171500
 DTEND;TZID=Europe/Madrid:20270119T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339537@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -1559,7 +984,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270119T191500
 DTEND;TZID=Europe/Madrid:20270119T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339587@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -1573,7 +998,7 @@ BEGIN:VEVENT
 SUMMARY:Dia Europeu de la Mediació
 DTSTART;TZID=Europe/Madrid:20270120T160000
 DTEND;TZID=Europe/Madrid:20270120T183000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368246@agenda.santfeliu.local
 DESCRIPTION:Jornades i seminaris: Dia Europeu de la Mediació\n\nTipus: Jo
  rnades i seminaris\nLloc: Centre Cívic Les Tovalloles\nAdreça: Ra. Salut
@@ -1585,7 +1010,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270120T171500
 DTEND;TZID=Europe/Madrid:20270120T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3340069@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -1599,7 +1024,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270120T191500
 DTEND;TZID=Europe/Madrid:20270120T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339665@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -1612,7 +1037,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270121T171500
 DTEND;TZID=Europe/Madrid:20270121T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3338256@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -1626,7 +1051,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270121T191500
 DTEND;TZID=Europe/Madrid:20270121T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339717@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -1640,7 +1065,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270125T171500
 DTEND;TZID=Europe/Madrid:20270125T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337389@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -1654,7 +1079,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270126T171500
 DTEND;TZID=Europe/Madrid:20270126T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339538@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -1668,7 +1093,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270126T191500
 DTEND;TZID=Europe/Madrid:20270126T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339588@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -1682,7 +1107,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270127T171500
 DTEND;TZID=Europe/Madrid:20270127T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3340071@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -1696,7 +1121,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270127T191500
 DTEND;TZID=Europe/Madrid:20270127T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339666@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -1709,7 +1134,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270128T171500
 DTEND;TZID=Europe/Madrid:20270128T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3338257@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -1723,7 +1148,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270128T191500
 DTEND;TZID=Europe/Madrid:20270128T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339718@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -1737,7 +1162,7 @@ BEGIN:VEVENT
 SUMMARY:Campanya donació de plasma
 DTSTART;TZID=Europe/Madrid:20270129T163000
 DTEND;TZID=Europe/Madrid:20270129T203000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3368339@agenda.santfeliu.local
 DESCRIPTION:Campanya: Campanya donació de plasma\n\nCampanya de donació 
  de plasma. De 16h a 21h. També fent reserva prèvia a donarsang@gencat.ca
@@ -1751,7 +1176,7 @@ SUMMARY:Futbol Veterans Masculí Penya Blanc Blava SF - Les Fonts de Terra
  ssa
 DTSTART;TZID=Europe/Madrid:20270130T153000
 DTEND;TZID=Europe/Madrid:20270130T173000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337823@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Veterans Masculí Penya Blanc Bl
  ava SF - Les Fonts de Terrassa\n\nTipus: Competició esportiva\nLloc: Camp
@@ -1764,7 +1189,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270201T171500
 DTEND;TZID=Europe/Madrid:20270201T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337388@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -1778,7 +1203,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270202T171500
 DTEND;TZID=Europe/Madrid:20270202T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339540@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -1792,7 +1217,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270202T191500
 DTEND;TZID=Europe/Madrid:20270202T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339589@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -1806,7 +1231,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270203T171500
 DTEND;TZID=Europe/Madrid:20270203T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3340087@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -1820,7 +1245,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270203T191500
 DTEND;TZID=Europe/Madrid:20270203T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339667@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -1833,7 +1258,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270204T171500
 DTEND;TZID=Europe/Madrid:20270204T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3338261@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -1847,7 +1272,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270204T191500
 DTEND;TZID=Europe/Madrid:20270204T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339724@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -1862,7 +1287,7 @@ SUMMARY:Bàsquet cadira de rodes Sènior Masculí Barça UNES - Bàsquet G
  irona BCR
 DTSTART;TZID=Europe/Madrid:20270206T160000
 DTEND;TZID=Europe/Madrid:20270206T173000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3358455@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Bàsquet cadira de rodes Sènior Mascul
  í Barça UNES - Bàsquet Girona BCR\n\nTipus: Competició esportiva\nLloc
@@ -1877,7 +1302,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270208T171500
 DTEND;TZID=Europe/Madrid:20270208T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337390@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -1891,7 +1316,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270209T171500
 DTEND;TZID=Europe/Madrid:20270209T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339541@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -1905,7 +1330,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270209T191500
 DTEND;TZID=Europe/Madrid:20270209T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339590@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -1919,7 +1344,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270210T171500
 DTEND;TZID=Europe/Madrid:20270210T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3340089@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -1933,7 +1358,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270210T191500
 DTEND;TZID=Europe/Madrid:20270210T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339671@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -1946,7 +1371,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270211T171500
 DTEND;TZID=Europe/Madrid:20270211T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3338259@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -1960,7 +1385,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270211T191500
 DTEND;TZID=Europe/Madrid:20270211T210000
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3339725@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -1974,7 +1399,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270215T171500
 DTEND;TZID=Europe/Madrid:20270215T191500
-DTSTAMP:20261218T102855Z
+DTSTAMP:20261219T095847Z
 UID:santfeliu-3337392@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -1983,5 +1408,45 @@ DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
  niment/3337392
 LOCATION:Palau Falguera - Auditori - C. Falguera 0002 BX
 URL:https://www.santfeliu.cat/esdeveniment/3337392
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
+DTSTART;TZID=Europe/Madrid:20270216T171500
+DTEND;TZID=Europe/Madrid:20270216T191500
+DTSTAMP:20261219T095847Z
+UID:santfeliu-3339542@agenda.santfeliu.local
+DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
+ NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
+  - Marc Crivillé\n\nTipus: Concerts i audicions musicals\nLloc: Palau Fal
+ guera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santf
+ eliu.cat/esdeveniment/3339542
+LOCATION:Palau Falguera - Auditori - C. Falguera 0002 BX
+URL:https://www.santfeliu.cat/esdeveniment/3339542
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
+DTSTART;TZID=Europe/Madrid:20270216T191500
+DTEND;TZID=Europe/Madrid:20270216T210000
+DTSTAMP:20261219T095847Z
+UID:santfeliu-3339591@agenda.santfeliu.local
+DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
+ STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
+ \nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nA
+ dreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdevenime
+ nt/3339591
+LOCATION:Palau Falguera - Auditori - C. Falguera 0002 BX
+URL:https://www.santfeliu.cat/esdeveniment/3339591
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trobada d'Atletisme
+DTSTART;TZID=Europe/Madrid:20270217T093000
+DTEND;TZID=Europe/Madrid:20270217T123000
+DTSTAMP:20261219T095847Z
+UID:santfeliu-3361164@agenda.santfeliu.local
+DESCRIPTION:Activitats Esportives: Trobada d'Atletisme\n\nTipus: Activitat
+ s Esportives\nLloc: Estadi Municipal d'Atletisme\nAdreça: C. Mataró 0008
+  BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3361164
+LOCATION:Estadi Municipal d'Atletisme - C. Mataró 0008 BX
+URL:https://www.santfeliu.cat/esdeveniment/3361164
 END:VEVENT
 END:VCALENDAR
