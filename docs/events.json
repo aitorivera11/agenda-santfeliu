@@ -1,61 +1,5 @@
 [
   {
-    "id": "santfeliu-3364563@agenda.santfeliu.local",
-    "title": "XMAS GAME ZONE",
-    "start": "2026-12-21T16:00:00+01:00",
-    "end": "2026-12-21T20:30:00+01:00",
-    "description": "Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3364563",
-    "location": "Casal de Joves - Sala d'actes Pep Altayó - Ctra. Laureà Miró 0118 BX",
-    "locationName": "Casal de Joves - Sala d'actes Pep Altayó",
-    "address": "Ctra. Laureà Miró 0118 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3364563"
-  },
-  {
-    "id": "santfeliu-3337380@agenda.santfeliu.local",
-    "title": "Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)",
-    "start": "2026-12-21T17:15:00+01:00",
-    "end": "2026-12-21T19:15:00+01:00",
-    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3337380",
-    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
-    "locationName": "Palau Falguera - Auditori",
-    "address": "C. Falguera 0002 BX",
-    "type": "Concerts i audicions musicals",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3337380"
-  },
-  {
-    "id": "santfeliu-3363648@agenda.santfeliu.local",
-    "title": "Taller infantil Som Coders",
-    "start": "2026-12-21T17:45:00+01:00",
-    "end": "2026-12-21T18:45:00+01:00",
-    "description": "Activitats Literàries: Taller infantil Som Coders\n\nSom Coders és una xarxa de clubs de codi que neix dels barris i municipis per garantir que tots els infants d¿entre 9 i 12 anys tinguin accés a oportunitats digitals de qualitat. A càrrec de: Rompiendo la Brecha Inscripcions: Presencialment a la Torre del Roser o via formulari Formulari d'inscripcions Edat recomanada: de 9 a 12 anys\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala \"El temps de les cireres\"\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3363648",
-    "location": "Biblioteca M. Roig - Sala \"El temps de les cireres\" - C. Verge de Montserrat 0003 BX 02",
-    "locationName": "Biblioteca M. Roig - Sala \"El temps de les cireres\"",
-    "address": "C. Verge de Montserrat 0003 BX 02",
-    "type": "Activitats Literàries",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3363648"
-  },
-  {
-    "id": "santfeliu-3363663@agenda.santfeliu.local",
-    "title": "Rondes de lectures Metrópolis de Phillip Kerr",
-    "start": "2026-12-21T19:00:00+01:00",
-    "end": "2026-12-21T20:00:00+01:00",
-    "description": "Activitats Literàries: Rondes de lectures Metrópolis de Phillip Kerr\n\nEl 1928 Berlín viu els seus últims dies de desenfrenament abans de la caiguda de la República de Weimar. Enmig de tota aquesta voràgine es troba Bernie Gunther un jove policia que acaba d'incorporar-se a l'equip d'Homicidis. El seu primer treball consisteix a investigar les morts d'unes prostitutes a les quals els han arrencat el cuir cabellut. Quan a penes ha començat a estudiar el cas apareix un nou cadàver. A càrrec de: Salvador Grifell Inscripcions: Activitat amb inscripció. Places lliures\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3363663",
-    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
-    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
-    "address": "C. Verge de Montserrat 0003 BX 02",
-    "type": "Activitats Literàries",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3363663"
-  },
-  {
     "id": "santfeliu-3364560@agenda.santfeliu.local",
     "title": "XMAS GAME ZONE",
     "start": "2026-12-22T10:30:00+01:00",
@@ -1076,5 +1020,33 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339672"
+  },
+  {
+    "id": "santfeliu-3338262@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)",
+    "start": "2027-02-18T17:15:00+01:00",
+    "end": "2027-02-18T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Crivillé)-Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3338262",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3338262"
+  },
+  {
+    "id": "santfeliu-3339728@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)",
+    "start": "2027-02-18T19:15:00+01:00",
+    "end": "2027-02-18T21:00:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé- Ignasi Franco) Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339728",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3339728"
   }
 ]
