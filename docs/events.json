@@ -1,47 +1,5 @@
 [
   {
-    "id": "santfeliu-3364561@agenda.santfeliu.local",
-    "title": "XMAS GAME ZONE",
-    "start": "2026-12-23T10:30:00+01:00",
-    "end": "2026-12-23T13:30:00+01:00",
-    "description": "Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3364561",
-    "location": "Casal de Joves - Sala d'actes Pep Altayó - Ctra. Laureà Miró 0118 BX",
-    "locationName": "Casal de Joves - Sala d'actes Pep Altayó",
-    "address": "Ctra. Laureà Miró 0118 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3364561"
-  },
-  {
-    "id": "santfeliu-3364566@agenda.santfeliu.local",
-    "title": "XMAS GAME ZONE",
-    "start": "2026-12-23T16:00:00+01:00",
-    "end": "2026-12-23T20:30:00+01:00",
-    "description": "Nadal i reis: XMAS GAME ZONE\n\nTipus: Nadal i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3364566",
-    "location": "Casal de Joves - Sala d'actes Pep Altayó - Ctra. Laureà Miró 0118 BX",
-    "locationName": "Casal de Joves - Sala d'actes Pep Altayó",
-    "address": "Ctra. Laureà Miró 0118 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3364566"
-  },
-  {
-    "id": "santfeliu-3363665@agenda.santfeliu.local",
-    "title": "Taller familiar LEGO® Build the change",
-    "start": "2026-12-23T17:30:00+01:00",
-    "end": "2026-12-23T18:30:00+01:00",
-    "description": "Activitats Literàries: Taller familiar LEGO® Build the change\n\nUna activitat creativa i participativa on infants i famílies treballaran junts per imaginar i construir solucions als reptes del nostre entorn mitjançant peces LEGO®. A través del joc la creativitat i el treball en equip descobrirem com petites idees poden generar grans canvis per a un futur més sostenible i inclusiu. A càrrec d¿: Alea Ardanuy i Elisabet Morales Inscripcions: a partir del 16 de desembre per telèfon presencialment o a través del formulari https://forms.gle/yaXX9jiGUAV6taNb6 Edat recomanada: per a infants de 6 a 12 anys acompanyats d¿un adult Nombre màxim de participants: 20\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3363665",
-    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
-    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
-    "address": "C. Verge de Montserrat 0003 BX 02",
-    "type": "Activitats Literàries",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3363665"
-  },
-  {
     "id": "santfeliu-3356330@agenda.santfeliu.local",
     "title": "63è Trofeu Molinet de minibàsquet (categoria mini)",
     "start": "2026-12-27T08:30:00+01:00",
@@ -978,5 +936,19 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339728"
+  },
+  {
+    "id": "santfeliu-3337826@agenda.santfeliu.local",
+    "title": "Futbol Veterans Masculí Penya Blanc Blava SF - La Romanica",
+    "start": "2027-02-20T15:30:00+01:00",
+    "end": "2027-02-20T17:30:00+01:00",
+    "description": "Competició esportiva: Futbol Veterans Masculí Penya Blanc Blava SF - La Romanica\n\nTipus: Competició esportiva\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3337826",
+    "location": "Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX",
+    "locationName": "Camp de Futbol Municipal Les Grases",
+    "address": "C. Mataró 0002 BX",
+    "type": "Competició esportiva",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3337826"
   }
 ]
