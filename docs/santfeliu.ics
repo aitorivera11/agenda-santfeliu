@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20261227T083000
 DTEND;TZID=Europe/Madrid:20261227T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356330@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -22,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:1r Torneig de Futbol memorial Antonio Fajardo
 DTSTART;TZID=Europe/Madrid:20261227T113000
 DTEND;TZID=Europe/Madrid:20261227T140000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3368348@agenda.santfeliu.local
 DESCRIPTION:Activitats Esportives: 1r Torneig de Futbol memorial Antonio F
  ajardo\n\nOrganitza: Penya Blanc Blava de Sant Feliu de Llobregat\n\nTipus
@@ -36,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261227T170000
 DTEND;TZID=Europe/Madrid:20261227T220000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356341@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -50,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20261228T083000
 DTEND;TZID=Europe/Madrid:20261228T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356333@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: FULL EQUIP
 DTSTART;TZID=Europe/Madrid:20261228T160000
 DTEND;TZID=Europe/Madrid:20261228T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3364569@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: FULL EQUIP\n\nTipus: Nadal i rei
  s\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261228T170000
 DTEND;TZID=Europe/Madrid:20261228T220000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356342@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -91,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20261229T083000
 DTEND;TZID=Europe/Madrid:20261229T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356334@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -105,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: BINGO MUSICAL
 DTSTART;TZID=Europe/Madrid:20261229T160000
 DTEND;TZID=Europe/Madrid:20261229T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3364570@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: BINGO MUSICAL\n\nTipus: Nadal i 
  reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laur
@@ -118,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261229T170000
 DTEND;TZID=Europe/Madrid:20261229T220000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356343@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -132,7 +132,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: TALLER "PREPARA EL TEU COTILLÓ"
 DTSTART;TZID=Europe/Madrid:20261230T160000
 DTEND;TZID=Europe/Madrid:20261230T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3364572@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: TALLER "PREPARA EL TEU COTILLÓ"
  \n\nTipus: Nadal i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\n
@@ -146,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20261230T170000
 DTEND;TZID=Europe/Madrid:20261230T220000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356344@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -160,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:Casal de Joves: CINEMA NADALENC
 DTSTART;TZID=Europe/Madrid:20261231T100000
 DTEND;TZID=Europe/Madrid:20261231T130000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3364573@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Casal de Joves: CINEMA NADALENC\n\nTipus: Nadal 
  i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. La
@@ -174,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20270102T083000
 DTEND;TZID=Europe/Madrid:20270102T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3366388@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20270102T170000
 DTEND;TZID=Europe/Madrid:20270102T220000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356345@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -202,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20270103T083000
 DTEND;TZID=Europe/Madrid:20270103T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3366389@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -216,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:Torneig solidari "cap nen sense joguina" de la Peña Recreativa SF
 DTSTART;TZID=Europe/Madrid:20270103T170000
 DTEND;TZID=Europe/Madrid:20270103T220000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356346@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: Torneig solidari "cap nen sense joguina" de la P
  eña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal 
@@ -230,7 +230,7 @@ BEGIN:VEVENT
 SUMMARY:63è Trofeu Molinet de minibàsquet (categoria mini)
 DTSTART;TZID=Europe/Madrid:20270104T083000
 DTEND;TZID=Europe/Madrid:20270104T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3356335@agenda.santfeliu.local
 DESCRIPTION:Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria m
  ini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos N
@@ -244,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270111T171500
 DTEND;TZID=Europe/Madrid:20270111T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337382@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -255,10 +255,22 @@ LOCATION:Palau Falguera - Auditori - C. Falguera 0002 BX
 URL:https://www.santfeliu.cat/esdeveniment/3337382
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Assessoria Salut i Sexualitat
+DTSTART;TZID=Europe/Madrid:20270111T180000
+DTEND;TZID=Europe/Madrid:20270111T200000
+DTSTAMP:20261224T112422Z
+UID:santfeliu-3371774@agenda.santfeliu.local
+DESCRIPTION:Taller: Assessoria Salut i Sexualitat\n\nTipus: Taller\nLloc: 
+ Casal de Joves - Despatx Planta 1\nAdreça: Ctra. Laureà Miró 0118 BX\nE
+ nllaç: https://www.santfeliu.cat/esdeveniment/3371774
+LOCATION:Casal de Joves - Despatx Planta 1 - Ctra. Laureà Miró 0118 BX
+URL:https://www.santfeliu.cat/esdeveniment/3371774
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270112T171500
 DTEND;TZID=Europe/Madrid:20270112T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339536@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -272,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270112T191500
 DTEND;TZID=Europe/Madrid:20270112T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339586@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -286,7 +298,7 @@ BEGIN:VEVENT
 SUMMARY:Campanya donació de sang
 DTSTART;TZID=Europe/Madrid:20270113T170000
 DTEND;TZID=Europe/Madrid:20270113T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3368321@agenda.santfeliu.local
 DESCRIPTION:Campanya: Campanya donació de sang\n\nCampanya de donació de
   sang. de 17h a 21h. També fent reserva prèvia en donarsang@gencat.cat\n
@@ -299,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270113T171500
 DTEND;TZID=Europe/Madrid:20270113T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3340068@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -313,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270113T191500
 DTEND;TZID=Europe/Madrid:20270113T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339664@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -326,7 +338,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270114T171500
 DTEND;TZID=Europe/Madrid:20270114T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3338255@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -340,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270114T191500
 DTEND;TZID=Europe/Madrid:20270114T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339716@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -354,7 +366,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol Veterans Masculí Penya Blanc Blava SF - Sant Lluis
 DTSTART;TZID=Europe/Madrid:20270116T153000
 DTEND;TZID=Europe/Madrid:20270116T173000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3336738@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Veterans Masculí Penya Blanc Bl
  ava SF - Sant Lluis\n\nTipus: Competició esportiva\nLloc: Camp de Futbol 
@@ -367,7 +379,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270118T171500
 DTEND;TZID=Europe/Madrid:20270118T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337386@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -381,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270119T171500
 DTEND;TZID=Europe/Madrid:20270119T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339537@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -395,7 +407,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270119T191500
 DTEND;TZID=Europe/Madrid:20270119T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339587@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -409,7 +421,7 @@ BEGIN:VEVENT
 SUMMARY:Dia Europeu de la Mediació
 DTSTART;TZID=Europe/Madrid:20270120T160000
 DTEND;TZID=Europe/Madrid:20270120T183000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3368246@agenda.santfeliu.local
 DESCRIPTION:Jornades i seminaris: Dia Europeu de la Mediació\n\nTipus: Jo
  rnades i seminaris\nLloc: Centre Cívic Les Tovalloles\nAdreça: Ra. Salut
@@ -421,7 +433,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270120T171500
 DTEND;TZID=Europe/Madrid:20270120T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3340069@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -435,7 +447,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270120T191500
 DTEND;TZID=Europe/Madrid:20270120T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339665@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -448,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270121T171500
 DTEND;TZID=Europe/Madrid:20270121T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3338256@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -462,7 +474,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270121T191500
 DTEND;TZID=Europe/Madrid:20270121T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339717@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -476,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270125T171500
 DTEND;TZID=Europe/Madrid:20270125T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337389@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -490,7 +502,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270126T171500
 DTEND;TZID=Europe/Madrid:20270126T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339538@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -504,7 +516,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270126T191500
 DTEND;TZID=Europe/Madrid:20270126T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339588@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -518,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270127T171500
 DTEND;TZID=Europe/Madrid:20270127T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3340071@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -532,7 +544,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270127T191500
 DTEND;TZID=Europe/Madrid:20270127T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339666@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -545,7 +557,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270128T171500
 DTEND;TZID=Europe/Madrid:20270128T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3338257@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -559,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270128T191500
 DTEND;TZID=Europe/Madrid:20270128T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339718@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -573,7 +585,7 @@ BEGIN:VEVENT
 SUMMARY:Campanya donació de plasma
 DTSTART;TZID=Europe/Madrid:20270129T163000
 DTEND;TZID=Europe/Madrid:20270129T203000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3368339@agenda.santfeliu.local
 DESCRIPTION:Campanya: Campanya donació de plasma\n\nCampanya de donació 
  de plasma. De 16h a 21h. També fent reserva prèvia a donarsang@gencat.ca
@@ -587,7 +599,7 @@ SUMMARY:Futbol Veterans Masculí Penya Blanc Blava SF - Les Fonts de Terra
  ssa
 DTSTART;TZID=Europe/Madrid:20270130T153000
 DTEND;TZID=Europe/Madrid:20270130T173000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337823@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Veterans Masculí Penya Blanc Bl
  ava SF - Les Fonts de Terrassa\n\nTipus: Competició esportiva\nLloc: Camp
@@ -600,7 +612,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270201T171500
 DTEND;TZID=Europe/Madrid:20270201T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337388@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -611,10 +623,22 @@ LOCATION:Palau Falguera - Auditori - C. Falguera 0002 BX
 URL:https://www.santfeliu.cat/esdeveniment/3337388
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Assessoria Salut i Sexualitat
+DTSTART;TZID=Europe/Madrid:20270201T180000
+DTEND;TZID=Europe/Madrid:20270201T200000
+DTSTAMP:20261224T112422Z
+UID:santfeliu-3371775@agenda.santfeliu.local
+DESCRIPTION:Taller: Assessoria Salut i Sexualitat\n\nTipus: Taller\nLloc: 
+ Casal de Joves - Despatx Planta 1\nAdreça: Ctra. Laureà Miró 0118 BX\nE
+ nllaç: https://www.santfeliu.cat/esdeveniment/3371775
+LOCATION:Casal de Joves - Despatx Planta 1 - Ctra. Laureà Miró 0118 BX
+URL:https://www.santfeliu.cat/esdeveniment/3371775
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270202T171500
 DTEND;TZID=Europe/Madrid:20270202T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339540@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -628,7 +652,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270202T191500
 DTEND;TZID=Europe/Madrid:20270202T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339589@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -642,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270203T171500
 DTEND;TZID=Europe/Madrid:20270203T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3340087@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -656,7 +680,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270203T191500
 DTEND;TZID=Europe/Madrid:20270203T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339667@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -669,7 +693,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270204T171500
 DTEND;TZID=Europe/Madrid:20270204T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3338261@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -683,7 +707,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270204T191500
 DTEND;TZID=Europe/Madrid:20270204T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339724@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -698,7 +722,7 @@ SUMMARY:Bàsquet cadira de rodes Sènior Masculí Barça UNES - Bàsquet G
  irona BCR
 DTSTART;TZID=Europe/Madrid:20270206T160000
 DTEND;TZID=Europe/Madrid:20270206T173000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3358455@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Bàsquet cadira de rodes Sènior Mascul
  í Barça UNES - Bàsquet Girona BCR\n\nTipus: Competició esportiva\nLloc
@@ -713,7 +737,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270208T171500
 DTEND;TZID=Europe/Madrid:20270208T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337390@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -727,7 +751,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270209T171500
 DTEND;TZID=Europe/Madrid:20270209T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339541@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -741,7 +765,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270209T191500
 DTEND;TZID=Europe/Madrid:20270209T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339590@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -755,7 +779,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270210T171500
 DTEND;TZID=Europe/Madrid:20270210T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3340089@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -769,7 +793,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270210T191500
 DTEND;TZID=Europe/Madrid:20270210T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339671@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -782,7 +806,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270211T171500
 DTEND;TZID=Europe/Madrid:20270211T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3338259@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -796,7 +820,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270211T191500
 DTEND;TZID=Europe/Madrid:20270211T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339725@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -810,7 +834,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)
 DTSTART;TZID=Europe/Madrid:20270215T171500
 DTEND;TZID=Europe/Madrid:20270215T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337392@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Audito
@@ -824,7 +848,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270216T171500
 DTEND;TZID=Europe/Madrid:20270216T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339542@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CONJU
  NT DE BASE I VENTS (Marc Crivillé)\n\nAssignatura CONJUNT DE BASE I VENTS
@@ -838,7 +862,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ORQUESTRA (Roger i Sergi)
 DTSTART;TZID=Europe/Madrid:20270216T191500
 DTEND;TZID=Europe/Madrid:20270216T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339591@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ORQUE
  STRA (Roger i Sergi)\n\nAssignatura ORQUESTRA (Roger i Sergi) - Auditori\n
@@ -852,7 +876,7 @@ BEGIN:VEVENT
 SUMMARY:Trobada d'Atletisme
 DTSTART;TZID=Europe/Madrid:20270217T093000
 DTEND;TZID=Europe/Madrid:20270217T123000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3361164@agenda.santfeliu.local
 DESCRIPTION:Activitats Esportives: Trobada d'Atletisme\n\nTipus: Activitat
  s Esportives\nLloc: Estadi Municipal d'Atletisme\nAdreça: C. Mataró 0008
@@ -864,7 +888,7 @@ BEGIN:VEVENT
 SUMMARY:Campanya donació de sang
 DTSTART;TZID=Europe/Madrid:20270217T170000
 DTEND;TZID=Europe/Madrid:20270217T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3368322@agenda.santfeliu.local
 DESCRIPTION:Campanya: Campanya donació de sang\n\nCampanya de donació de
   sang. de 17h a 21h. També fent reserva prèvia en donarsang@gencat.cat\n
@@ -877,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)
 DTSTART;TZID=Europe/Madrid:20270217T171500
 DTEND;TZID=Europe/Madrid:20270217T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3340090@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL
   1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipu
@@ -891,7 +915,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BANDA (Pepa)
 DTSTART;TZID=Europe/Madrid:20270217T191500
 DTEND;TZID=Europe/Madrid:20270217T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339672@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA
   (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicion
@@ -904,7 +928,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)
 DTSTART;TZID=Europe/Madrid:20270218T171500
 DTEND;TZID=Europe/Madrid:20270218T191500
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3338262@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI
   VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Cri
@@ -918,7 +942,7 @@ BEGIN:VEVENT
 SUMMARY:Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)
 DTSTART;TZID=Europe/Madrid:20270218T191500
 DTEND;TZID=Europe/Madrid:20270218T210000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3339728@agenda.santfeliu.local
 DESCRIPTION:Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG B
  AND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé
@@ -932,7 +956,7 @@ BEGIN:VEVENT
 SUMMARY:Futbol Veterans Masculí Penya Blanc Blava SF - La Romanica
 DTSTART;TZID=Europe/Madrid:20270220T153000
 DTEND;TZID=Europe/Madrid:20270220T173000
-DTSTAMP:20261223T112426Z
+DTSTAMP:20261224T112422Z
 UID:santfeliu-3337826@agenda.santfeliu.local
 DESCRIPTION:Competició esportiva: Futbol Veterans Masculí Penya Blanc Bl
  ava SF - La Romanica\n\nTipus: Competició esportiva\nLloc: Camp de Futbol
