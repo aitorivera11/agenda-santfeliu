@@ -1,47 +1,5 @@
 [
   {
-    "id": "santfeliu-3356330@agenda.santfeliu.local",
-    "title": "63è Trofeu Molinet de minibàsquet (categoria mini)",
-    "start": "2026-12-27T08:30:00+01:00",
-    "end": "2026-12-27T20:30:00+01:00",
-    "description": "Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria mini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356330",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356330"
-  },
-  {
-    "id": "santfeliu-3368348@agenda.santfeliu.local",
-    "title": "1r Torneig de Futbol memorial Antonio Fajardo",
-    "start": "2026-12-27T11:30:00+01:00",
-    "end": "2026-12-27T14:00:00+01:00",
-    "description": "Activitats Esportives: 1r Torneig de Futbol memorial Antonio Fajardo\n\nOrganitza: Penya Blanc Blava de Sant Feliu de Llobregat\n\nTipus: Activitats Esportives\nLloc: Camp de Futbol Municipal Les Grases\nAdreça: C. Mataró 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3368348",
-    "location": "Camp de Futbol Municipal Les Grases - C. Mataró 0002 BX",
-    "locationName": "Camp de Futbol Municipal Les Grases",
-    "address": "C. Mataró 0002 BX",
-    "type": "Activitats Esportives",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3368348"
-  },
-  {
-    "id": "santfeliu-3356341@agenda.santfeliu.local",
-    "title": "Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF",
-    "start": "2026-12-27T17:00:00+01:00",
-    "end": "2026-12-27T22:00:00+01:00",
-    "description": "Nadal i reis: Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356341",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356341"
-  },
-  {
     "id": "santfeliu-3356333@agenda.santfeliu.local",
     "title": "63è Trofeu Molinet de minibàsquet (categoria mini)",
     "start": "2026-12-28T08:30:00+01:00",
@@ -1020,5 +978,33 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339593"
+  },
+  {
+    "id": "santfeliu-3340091@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)",
+    "start": "2027-02-24T17:15:00+01:00",
+    "end": "2027-02-24T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA CORAL 1 (Neus i Lorena)\n\nAssignatura CORAL 1 (Neus i Lorena) Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3340091",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3340091"
+  },
+  {
+    "id": "santfeliu-3339673@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA BANDA (Pepa)",
+    "start": "2027-02-24T19:15:00+01:00",
+    "end": "2027-02-24T21:00:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BANDA (Pepa)\n\nAssignatura BANDA (Pepa) Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339673",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3339673"
   }
 ]
