@@ -1,47 +1,5 @@
 [
   {
-    "id": "santfeliu-3356333@agenda.santfeliu.local",
-    "title": "63è Trofeu Molinet de minibàsquet (categoria mini)",
-    "start": "2026-12-28T08:30:00+01:00",
-    "end": "2026-12-28T20:30:00+01:00",
-    "description": "Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria mini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356333",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356333"
-  },
-  {
-    "id": "santfeliu-3364569@agenda.santfeliu.local",
-    "title": "Casal de Joves: FULL EQUIP",
-    "start": "2026-12-28T16:00:00+01:00",
-    "end": "2026-12-28T20:30:00+01:00",
-    "description": "Nadal i reis: Casal de Joves: FULL EQUIP\n\nTipus: Nadal i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3364569",
-    "location": "Casal de Joves - Sala d'actes Pep Altayó - Ctra. Laureà Miró 0118 BX",
-    "locationName": "Casal de Joves - Sala d'actes Pep Altayó",
-    "address": "Ctra. Laureà Miró 0118 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3364569"
-  },
-  {
-    "id": "santfeliu-3356342@agenda.santfeliu.local",
-    "title": "Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF",
-    "start": "2026-12-28T17:00:00+01:00",
-    "end": "2026-12-28T22:00:00+01:00",
-    "description": "Nadal i reis: Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356342",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356342"
-  },
-  {
     "id": "santfeliu-3356334@agenda.santfeliu.local",
     "title": "63è Trofeu Molinet de minibàsquet (categoria mini)",
     "start": "2026-12-29T08:30:00+01:00",
@@ -1006,5 +964,33 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339673"
+  },
+  {
+    "id": "santfeliu-3338263@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)",
+    "start": "2027-02-25T17:15:00+01:00",
+    "end": "2027-02-25T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI VENTS 1 (Tom i Marc Crivillé)\n\nAssignatura ESPAI VENTS (Tom i Marc Crivillé)-Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3338263",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3338263"
+  },
+  {
+    "id": "santfeliu-3339729@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)",
+    "start": "2027-02-25T19:15:00+01:00",
+    "end": "2027-02-25T21:00:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)\n\nAssignatura BIG BAND (Marc Crivillé- Ignasi Franco) Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3339729",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3339729"
   }
 ]
