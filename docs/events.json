@@ -1,47 +1,5 @@
 [
   {
-    "id": "santfeliu-3356334@agenda.santfeliu.local",
-    "title": "63è Trofeu Molinet de minibàsquet (categoria mini)",
-    "start": "2026-12-29T08:30:00+01:00",
-    "end": "2026-12-29T20:30:00+01:00",
-    "description": "Nadal i reis: 63è Trofeu Molinet de minibàsquet (categoria mini)\n\nTipus: Nadal i reis\nLloc: Palau Municipal d'Esports Juan Carlos Navarro\nAdreça: Rbla. Marquesa de Castellbell 0017 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356334",
-    "location": "Palau Municipal d'Esports Juan Carlos Navarro - Rbla. Marquesa de Castellbell 0017 BX",
-    "locationName": "Palau Municipal d'Esports Juan Carlos Navarro",
-    "address": "Rbla. Marquesa de Castellbell 0017 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356334"
-  },
-  {
-    "id": "santfeliu-3364570@agenda.santfeliu.local",
-    "title": "Casal de Joves: BINGO MUSICAL",
-    "start": "2026-12-29T16:00:00+01:00",
-    "end": "2026-12-29T20:30:00+01:00",
-    "description": "Nadal i reis: Casal de Joves: BINGO MUSICAL\n\nTipus: Nadal i reis\nLloc: Casal de Joves - Sala d'actes Pep Altayó\nAdreça: Ctra. Laureà Miró 0118 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3364570",
-    "location": "Casal de Joves - Sala d'actes Pep Altayó - Ctra. Laureà Miró 0118 BX",
-    "locationName": "Casal de Joves - Sala d'actes Pep Altayó",
-    "address": "Ctra. Laureà Miró 0118 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3364570"
-  },
-  {
-    "id": "santfeliu-3356343@agenda.santfeliu.local",
-    "title": "Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF",
-    "start": "2026-12-29T17:00:00+01:00",
-    "end": "2026-12-29T22:00:00+01:00",
-    "description": "Nadal i reis: Torneig solidari \"cap nen sense joguina\" de la Peña Recreativa SF\n\nTipus: Nadal i reis\nLloc: Camp de Futbol Municipal Falguera\nAdreça: C. Reverend Martí Duran 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3356343",
-    "location": "Camp de Futbol Municipal Falguera - C. Reverend Martí Duran 0002 BX",
-    "locationName": "Camp de Futbol Municipal Falguera",
-    "address": "C. Reverend Martí Duran 0002 BX",
-    "type": "Nadal i reis",
-    "free": "",
-    "price": "",
-    "url": "https://www.santfeliu.cat/esdeveniment/3356343"
-  },
-  {
     "id": "santfeliu-3364572@agenda.santfeliu.local",
     "title": "Casal de Joves: TALLER \"PREPARA EL TEU COTILLÓ\"",
     "start": "2026-12-30T16:00:00+01:00",
@@ -154,6 +112,34 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3356335"
   },
   {
+    "id": "santfeliu-3373014@agenda.santfeliu.local",
+    "title": "Racó de l'Artista: MARCEL CANAL MONTALBAN (marsaladocm)",
+    "start": "2027-01-07T10:00:00+01:00",
+    "end": "2027-01-31T10:00:00+01:00",
+    "description": "Activitats Literàries: Racó de l'Artista: MARCEL CANAL MONTALBAN (marsaladocm)\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Vestíbul\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373014",
+    "location": "Biblioteca M. Roig - Vestíbul - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Vestíbul",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373014"
+  },
+  {
+    "id": "santfeliu-3373005@agenda.santfeliu.local",
+    "title": "Hora del conte The Grimm Blues Brothers",
+    "start": "2027-01-09T12:00:00+01:00",
+    "end": "2027-01-09T13:00:00+01:00",
+    "description": "Activitats Literàries: Hora del conte The Grimm Blues Brothers\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Infantil\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373005",
+    "location": "Biblioteca M. Roig - Infantil - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Infantil",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373005"
+  },
+  {
     "id": "santfeliu-3337382@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)",
     "start": "2027-01-11T17:15:00+01:00",
@@ -166,6 +152,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3337382"
+  },
+  {
+    "id": "santfeliu-3373007@agenda.santfeliu.local",
+    "title": "Taller infantil Som Coders",
+    "start": "2027-01-11T17:45:00+01:00",
+    "end": "2027-01-11T18:45:00+01:00",
+    "description": "Activitats Literàries: Taller infantil Som Coders\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala \"El temps de les cireres\"\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373007",
+    "location": "Biblioteca M. Roig - Sala \"El temps de les cireres\" - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala \"El temps de les cireres\"",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373007"
   },
   {
     "id": "santfeliu-3371774@agenda.santfeliu.local",
@@ -182,6 +182,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3371774"
   },
   {
+    "id": "santfeliu-3373006@agenda.santfeliu.local",
+    "title": "Xerrada Viatgem a ... Angkor (Cambodja)",
+    "start": "2027-01-11T18:30:00+01:00",
+    "end": "2027-01-11T19:30:00+01:00",
+    "description": "Activitats Literàries: Xerrada Viatgem a ... Angkor (Cambodja)\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373006",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373006"
+  },
+  {
     "id": "santfeliu-3339536@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)",
     "start": "2027-01-12T17:15:00+01:00",
@@ -194,6 +208,34 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339536"
+  },
+  {
+    "id": "santfeliu-3373010@agenda.santfeliu.local",
+    "title": "PetitLab d'imatges i lletres",
+    "start": "2027-01-12T17:30:00+01:00",
+    "end": "2027-01-12T18:30:00+01:00",
+    "description": "Activitats Literàries: PetitLab d'imatges i lletres\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Infantil\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373010",
+    "location": "Biblioteca M. Roig - Infantil - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Infantil",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373010"
+  },
+  {
+    "id": "santfeliu-3373021@agenda.santfeliu.local",
+    "title": "Club de lectura dels dimarts Corazón tan blanco de Javier Marías",
+    "start": "2027-01-12T19:00:00+01:00",
+    "end": "2027-01-12T20:00:00+01:00",
+    "description": "Activitats Literàries: Club de lectura dels dimarts Corazón tan blanco de Javier Marías\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373021",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373021"
   },
   {
     "id": "santfeliu-3339586@agenda.santfeliu.local",
@@ -238,6 +280,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3340068"
   },
   {
+    "id": "santfeliu-3373020@agenda.santfeliu.local",
+    "title": "Tertúlies filosòfiques Nova il·lustració radical de Marina Garcés",
+    "start": "2027-01-13T19:00:00+01:00",
+    "end": "2027-01-13T20:00:00+01:00",
+    "description": "Activitats Literàries: Tertúlies filosòfiques Nova il·lustració radical de Marina Garcés\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373020",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373020"
+  },
+  {
     "id": "santfeliu-3339664@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA BANDA (Pepa)",
     "start": "2027-01-13T19:15:00+01:00",
@@ -280,6 +336,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3339716"
   },
   {
+    "id": "santfeliu-3373011@agenda.santfeliu.local",
+    "title": "Taller STEM Matemàgia",
+    "start": "2027-01-15T17:30:00+01:00",
+    "end": "2027-01-15T18:30:00+01:00",
+    "description": "Activitats Literàries: Taller STEM Matemàgia\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373011",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373011"
+  },
+  {
     "id": "santfeliu-3336738@agenda.santfeliu.local",
     "title": "Futbol Veterans Masculí Penya Blanc Blava SF - Sant Lluis",
     "start": "2027-01-16T15:30:00+01:00",
@@ -306,6 +376,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3337386"
+  },
+  {
+    "id": "santfeliu-3373008@agenda.santfeliu.local",
+    "title": "Taller infantil Som Coders",
+    "start": "2027-01-18T17:45:00+01:00",
+    "end": "2027-01-18T18:45:00+01:00",
+    "description": "Activitats Literàries: Taller infantil Som Coders\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala \"El temps de les cireres\"\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373008",
+    "location": "Biblioteca M. Roig - Sala \"El temps de les cireres\" - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala \"El temps de les cireres\"",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373008"
   },
   {
     "id": "santfeliu-3339537@agenda.santfeliu.local",
@@ -392,6 +476,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3338256"
   },
   {
+    "id": "santfeliu-3373019@agenda.santfeliu.local",
+    "title": "Club de lectura infantil El peix número 14 de Jennifer L. Holm",
+    "start": "2027-01-21T18:00:00+01:00",
+    "end": "2027-01-21T19:00:00+01:00",
+    "description": "Activitats Literàries: Club de lectura infantil El peix número 14 de Jennifer L. Holm\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala \"El temps de les cireres\"\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373019",
+    "location": "Biblioteca M. Roig - Sala \"El temps de les cireres\" - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala \"El temps de les cireres\"",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373019"
+  },
+  {
     "id": "santfeliu-3339717@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)",
     "start": "2027-01-21T19:15:00+01:00",
@@ -404,6 +502,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339717"
+  },
+  {
+    "id": "santfeliu-3373012@agenda.santfeliu.local",
+    "title": "Storytime A world of magic",
+    "start": "2027-01-23T12:00:00+01:00",
+    "end": "2027-01-23T13:00:00+01:00",
+    "description": "Activitats Literàries: Storytime A world of magic\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373012",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373012"
   },
   {
     "id": "santfeliu-3337389@agenda.santfeliu.local",
@@ -420,6 +532,34 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3337389"
   },
   {
+    "id": "santfeliu-3373009@agenda.santfeliu.local",
+    "title": "Taller infantil Som Coders",
+    "start": "2027-01-25T17:45:00+01:00",
+    "end": "2027-01-25T18:45:00+01:00",
+    "description": "Activitats Literàries: Taller infantil Som Coders\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala \"El temps de les cireres\"\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373009",
+    "location": "Biblioteca M. Roig - Sala \"El temps de les cireres\" - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala \"El temps de les cireres\"",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373009"
+  },
+  {
+    "id": "santfeliu-3373017@agenda.santfeliu.local",
+    "title": "Rondes de lectures Tòquio blues de Haruki Murakami",
+    "start": "2027-01-25T19:00:00+01:00",
+    "end": "2027-01-25T20:00:00+01:00",
+    "description": "Activitats Literàries: Rondes de lectures Tòquio blues de Haruki Murakami\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373017",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373017"
+  },
+  {
     "id": "santfeliu-3339538@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA CONJUNT DE BASE I VENTS (Marc Crivillé)",
     "start": "2027-01-26T17:15:00+01:00",
@@ -432,6 +572,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339538"
+  },
+  {
+    "id": "santfeliu-3373018@agenda.santfeliu.local",
+    "title": "Club de lectura en francès L¿home qui lisait des livres de Rachid Benzine",
+    "start": "2027-01-26T19:00:00+01:00",
+    "end": "2027-01-26T19:30:00+01:00",
+    "description": "Activitats Literàries: Club de lectura en francès L¿home qui lisait des livres de Rachid Benzine\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373018",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373018"
   },
   {
     "id": "santfeliu-3339588@agenda.santfeliu.local",
@@ -462,6 +616,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3340071"
   },
   {
+    "id": "santfeliu-3373016@agenda.santfeliu.local",
+    "title": "Club de lectura dels dimecres Explica-m'ho tot de Elisabeth Strout",
+    "start": "2027-01-27T19:00:00+01:00",
+    "end": "2027-01-27T20:00:00+01:00",
+    "description": "Activitats Literàries: Club de lectura dels dimecres Explica-m'ho tot de Elisabeth Strout\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373016",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373016"
+  },
+  {
     "id": "santfeliu-3339666@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA BANDA (Pepa)",
     "start": "2027-01-27T19:15:00+01:00",
@@ -490,6 +658,20 @@
     "url": "https://www.santfeliu.cat/esdeveniment/3338257"
   },
   {
+    "id": "santfeliu-3373015@agenda.santfeliu.local",
+    "title": "MiniClub infantil L'intercanvi de L. Karol",
+    "start": "2027-01-28T18:00:00+01:00",
+    "end": "2027-01-28T19:00:00+01:00",
+    "description": "Activitats Literàries: MiniClub infantil L'intercanvi de L. Karol\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala \"El temps de les cireres\"\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373015",
+    "location": "Biblioteca M. Roig - Sala \"El temps de les cireres\" - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala \"El temps de les cireres\"",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373015"
+  },
+  {
     "id": "santfeliu-3339718@agenda.santfeliu.local",
     "title": "Activitat EMM-ASSIGNATURA BIG BAND (Marc Crivillé-Ignasi Franco)",
     "start": "2027-01-28T19:15:00+01:00",
@@ -516,6 +698,20 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3368339"
+  },
+  {
+    "id": "santfeliu-3373013@agenda.santfeliu.local",
+    "title": "Minimúsics Els sons de l'hivern",
+    "start": "2027-01-30T11:00:00+01:00",
+    "end": "2027-01-30T12:00:00+01:00",
+    "description": "Activitats Literàries: Minimúsics Els sons de l'hivern\n\nTipus: Activitats Literàries\nLloc: Biblioteca M. Roig - Sala Joana Raspall\nAdreça: C. Verge de Montserrat 0003 BX 02\nEnllaç: https://www.santfeliu.cat/esdeveniment/3373013",
+    "location": "Biblioteca M. Roig - Sala Joana Raspall - C. Verge de Montserrat 0003 BX 02",
+    "locationName": "Biblioteca M. Roig - Sala Joana Raspall",
+    "address": "C. Verge de Montserrat 0003 BX 02",
+    "type": "Activitats Literàries",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3373013"
   },
   {
     "id": "santfeliu-3337823@agenda.santfeliu.local",
