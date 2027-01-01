@@ -1146,5 +1146,33 @@
     "free": "",
     "price": "",
     "url": "https://www.santfeliu.cat/esdeveniment/3339729"
+  },
+  {
+    "id": "santfeliu-3337394@agenda.santfeliu.local",
+    "title": "Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)",
+    "start": "2027-03-01T17:15:00+01:00",
+    "end": "2027-03-01T19:15:00+01:00",
+    "description": "Concerts i audicions musicals: Activitat EMM-ASSIGNATURA ESPAI CORDES 1 (Anna i Sergi)\n\nAssignatura ESPAI CORDES (Anna i Sergi)-Auditori\n\nTipus: Concerts i audicions musicals\nLloc: Palau Falguera - Auditori\nAdreça: C. Falguera 0002 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3337394",
+    "location": "Palau Falguera - Auditori - C. Falguera 0002 BX",
+    "locationName": "Palau Falguera - Auditori",
+    "address": "C. Falguera 0002 BX",
+    "type": "Concerts i audicions musicals",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3337394"
+  },
+  {
+    "id": "santfeliu-3371776@agenda.santfeliu.local",
+    "title": "Assessoria Salut i Sexualitat",
+    "start": "2027-03-01T18:00:00+01:00",
+    "end": "2027-03-01T20:00:00+01:00",
+    "description": "Taller: Assessoria Salut i Sexualitat\n\nTipus: Taller\nLloc: Casal de Joves - Despatx Planta 1\nAdreça: Ctra. Laureà Miró 0118 BX\nEnllaç: https://www.santfeliu.cat/esdeveniment/3371776",
+    "location": "Casal de Joves - Despatx Planta 1 - Ctra. Laureà Miró 0118 BX",
+    "locationName": "Casal de Joves - Despatx Planta 1",
+    "address": "Ctra. Laureà Miró 0118 BX",
+    "type": "Taller",
+    "free": "",
+    "price": "",
+    "url": "https://www.santfeliu.cat/esdeveniment/3371776"
   }
 ]
